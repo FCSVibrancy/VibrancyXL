@@ -4,6 +4,11 @@
 .journey-intro .eyebrow{margin:0 0 12px;color:#d7c772}
 .journey-intro h1{font:700 clamp(34px,4.2vw,58px)/1.12 Georgia,'Times New Roman',serif;letter-spacing:-.025em;margin:0 0 18px;color:#fbfaf5}
 .journey-intro .description{font-size:clamp(18px,2vw,23px);line-height:1.5;color:#e4ddc4;margin:0}
+.journey-download{display:flex;align-items:center;gap:16px;margin:28px 0;padding:20px 22px;border:1px solid #ad9440;border-radius:14px;background:#20251d;color:#f7f8f4;text-decoration:none}
+.journey-download-icon{display:grid;place-items:center;width:44px;height:44px;flex-shrink:0;color:#e5ce7c}
+.journey-download-icon svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.journey-download>span:nth-child(2){flex:1;min-width:0}.journey-download strong{display:block;font-size:19px;line-height:1.4;margin-bottom:4px}.journey-download span span{display:block;font-size:16px;line-height:1.5;color:#d4d7ce}
+.journey-download-action{font-size:14px;font-weight:700;color:#e5ce7c;white-space:nowrap}.journey-download:hover{border-color:#e5ce7c;background:#2b3125}.journey-download:focus-visible{outline:3px solid #e5ce7c;outline-offset:5px}
 .journey-milestones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:36px 0}
 .journey-milestones a{display:flex;flex-direction:column;gap:7px;padding:23px;background:#20251d;border:1px solid #71643c;border-radius:14px;color:#f7f8f4;text-decoration:none;min-width:0}
 .journey-date{font-size:14px;font-weight:700;letter-spacing:.05em;color:#e5ce7c}
@@ -23,4 +28,5 @@
 .journey-next a{display:inline-flex;align-items:center;min-height:44px;color:#e5ce7c;font-size:16px;font-weight:700;text-underline-offset:5px}
 .journey-milestones a:focus-visible,.journey-next a:focus-visible{outline:3px solid #e5ce7c;outline-offset:5px}
 @media(max-width:650px){.journey-milestones{grid-template-columns:1fr;gap:12px;margin:28px 0}.journey-milestones a{padding:20px}.journey-content{padding:28px 20px 48px}.journey-story{padding:26px 22px}.journey-story section>p:not(.journey-chapter){font-size:17px;line-height:1.75}.journey-story section+section{margin-top:28px;padding-top:28px}}
-@media print{.journey-page{background:#fff;color:#202820}.journey-page .hero,.journey-page .site-header,.journey-page .back,.journey-milestones,.journey-next,.journey-page .site-footer,.journey-page main>[role=status]{display:none!important}.journey-content{max-width:none;padding:0}.journey-intro h1{color:#202820;font-size:30px}.journey-intro .description,.journey-intro .eyebrow{color:#51471f}.journey-intro .dashboard-medallion{display:none}.journey-story{padding:0;background:#fff}.journey-story h2{break-after:avoid}.journey-story p{orphans:3;widows:3}.journey-vision{break-inside:avoid}}
+@media(max-width:650px){.journey-download{flex-wrap:wrap;padding:18px 16px;gap:14px}.journey-download-action{margin-left:58px}}
+@media print{.journey-page{background:#fff;color:#202820}.journey-page .hero,.journey-page .site-header,.journey-page .back,.journey-download,.journey-milestones,.journey-next,.journey-page .site-footer,.journey-page main>[role=status]{display:none!important}.journey-content{max-width:none;padding:0}.journey-intro h1{color:#202820;font-size:30px}.journey-intro .description,.journey-intro .eyebrow{color:#51471f}.journey-intro .dashboard-medallion{display:none}.journey-story{padding:0;background:#fff}.journey-story h2{break-after:avoid}.journey-story p{orphans:3;widows:3}.journey-vision{break-inside:avoid}}
