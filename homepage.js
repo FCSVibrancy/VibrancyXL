@@ -38,9 +38,9 @@
   event.preventDefault();enterLearning(destination);
  });
  window.addEventListener('pagehide',()=>{cancelEntry();if(learningEntry?.open)learningEntry.close();});
- styleTiles(new Set(['learning']));
+ styleTiles(new Set(['learning','journey']));
  async function availability(){
- const ready=new Set(['learning']);
+ const ready=new Set(['learning','journey']);
  try{const response=await fetch('/api/indicators',{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!response.ok)throw Error();const data=await response.json();for(const row of data.indicators)if(VibrancyAreaIndicators.populated(row))ready.add(row.area_id);}catch{/* Unverified areas remain inactive. */}
  return ready;
  }
