@@ -1,0 +1,952 @@
+{
+  "version": "2026-12-07-indicator-refinement",
+  "status": "Proposed operational definitions; not empirically validated or adopted scoring rules.",
+  "scope": "Only indicator wording and evidence specifications are revised. Existing layout, navigation, rating scale, aggregation, demo data and capacity titles remain unchanged.",
+  "capacityIndicators": [
+    {
+      "id": 1,
+      "title": "Literacy and Communication",
+      "question": "Are our students developing the ability to read, write, communicate and express their understanding effectively in school and beyond?",
+      "expectation": "All students develop grade-level literacy and communication skills and apply those skills across content areas, authentic learning experiences and real-world situations.",
+      "indicators": [
+        {
+          "kind": "Priority",
+          "id": "1.1",
+          "text": "Students use purposeful Writing Across the Content each week to explain, analyze or apply learning, then improve their writing using feedback and Proficiency Scales.",
+          "studentEvidence": "Successive writing drafts, explanations and student reflections showing how feedback improved the work.",
+          "fcsAlignment": "Writing Across the Content · Next-Level Writing · Proficiency Scales",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 1000,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Successive writing drafts, explanations and student reflections showing how feedback improved the work."
+              }
+            ]
+          },
+          "rating": 5,
+          "demo": true
+        },
+        {
+          "kind": "Priority",
+          "id": "1.2",
+          "text": "Students create authentic written, oral, visual or digital products for an audience and explain their learning through BRIDGE Performance Assessments and Presentations of Learning.",
+          "studentEvidence": "Research-based publications, presentations or digital products with student explanations of purpose, quality and revision.",
+          "fcsAlignment": "Communication BPI · BRIDGE Performance Assessments · Presentations of Learning",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 1000,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Research-based publications, presentations or digital products with student explanations of purpose, quality and revision."
+              }
+            ]
+          },
+          "rating": 5,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "1.3",
+          "text": "Students communicate the same substantive idea for two different audiences or disciplinary purposes, adapt language, organization, evidence or medium, and explain how those choices make the meaning accessible and accurate.",
+          "rating": 5,
+          "demo": true,
+          "studentEvidence": "Two audience- or discipline-specific communications and a student explanation of purposeful differences; review meaning, accuracy, clarity and audience fit, not improvement over time."
+        },
+        {
+          "kind": "Secondary",
+          "id": "1.4",
+          "text": "Students regularly analyze, interpret and evaluate complex texts and information.",
+          "rating": 5,
+          "demo": true
+        }
+      ],
+      "alignment": "Writing Across the Content, Next-Level Writing, Guaranteed and Viable Curriculum, BRIDGE Performance Assessments, Communication BPI and Presentations of Learning.",
+      "evidence": "Professional recommendation memos, research papers, presentations, technical writing, digital publications and successive drafts demonstrating improvement.",
+      "outcomes": "Reading growth, writing proficiency, communication rubric performance, state assessment results and independent transfer of literacy skills.",
+      "safeguard": "",
+      "demo": true,
+      "rating": 4,
+      "access": {
+        "percent": 100,
+        "studentsWithAccess": 2000,
+        "k12Population": 2000,
+        "demo": true
+      }
+    },
+    {
+      "id": 2,
+      "title": "Informed Decision-Making",
+      "question": "Are our students learning to evaluate information, consider alternatives and make informed decisions?",
+      "expectation": "All students regularly apply knowledge, evidence, critical thinking and problem-solving skills to make and justify decisions.",
+      "indicators": [
+        {
+          "kind": "Priority",
+          "id": "2.1",
+          "text": "Students investigate authentic interdisciplinary problems, evaluate credible sources and justify a decision using evidence.",
+          "studentEvidence": "Data investigations, evidence briefs and research-supported recommendations comparing alternatives.",
+          "fcsAlignment": "Interdisciplinary Learning · Problem-Solving BPI · BRIDGE Performance Assessments",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 840,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Data investigations, evidence briefs and research-supported recommendations comparing alternatives."
+              }
+            ]
+          },
+          "rating": 1,
+          "demo": true
+        },
+        {
+          "kind": "Priority",
+          "id": "2.2",
+          "text": "Students make an age-appropriate economic, social or financial decision by comparing at least two feasible alternatives, using relevant quantitative and qualitative evidence, considering constraints, uncertainty and consequences, and defending their choice.",
+          "studentEvidence": "An alternatives comparison, relevant calculations or other evidence, and a decision explanation addressing trade-offs, consequences and what new evidence could change the choice.",
+          "fcsAlignment": "Problem-Solving BPI · Self-Reflection BPI · Authentic performance assessments",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 710,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: An alternatives comparison, relevant calculations or other evidence, and a decision explanation addressing trade-offs, consequences and what new evidence could change the choice."
+              }
+            ]
+          },
+          "rating": 2,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "2.3",
+          "text": "Students evaluate the credibility of information from multiple sources.",
+          "rating": 3,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "2.4",
+          "text": "Students reflect on decisions and revise their thinking when presented with new evidence.",
+          "rating": 4,
+          "demo": true
+        }
+      ],
+      "alignment": "Interdisciplinary Learning, Problem-Solving BPI, Self-Reflection BPI, BRIDGE Performance Assessments, data investigations and evidence briefs.",
+      "evidence": "Financial plans, data investigations, research-based recommendations, decision analyses and solutions to community or industry challenges.",
+      "outcomes": "Performance on unfamiliar decision-making tasks, quantitative reasoning, financial literacy and evidence-based reasoning.",
+      "safeguard": "",
+      "demo": true,
+      "rating": 4,
+      "access": {
+        "percent": 74,
+        "studentsWithAccess": 1480,
+        "k12Population": 2000,
+        "demo": true
+      }
+    },
+    {
+      "id": 3,
+      "title": "Character and Ethical Leadership",
+      "question": "Are our students learning to act responsibly, consider others and make ethical decisions?",
+      "expectation": "All students have meaningful opportunities to develop responsibility, integrity, empathy, ethical reasoning and leadership through their learning and interactions with others.",
+      "indicators": [
+        {
+          "kind": "Priority",
+          "id": "3.1",
+          "text": "Students examine ethical dilemmas and multiple perspectives within authentic learning, then defend a responsible course of action.",
+          "studentEvidence": "Ethical case analyses or community project recommendations explaining consequences and responsibilities.",
+          "fcsAlignment": "Learner Agency · Self-Reflection · Community-based performance assessments",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 580,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Ethical case analyses or community project recommendations explaining consequences and responsibilities."
+              }
+            ]
+          },
+          "rating": 2,
+          "demo": true
+        },
+        {
+          "kind": "Priority",
+          "id": "3.2",
+          "text": "During shared work, students fulfill agreed responsibilities, represent their own and others' contributions honestly, respond fairly to disagreement, and justify an action using its effects on others rather than task completion alone.",
+          "studentEvidence": "A concrete student account and corroborating work or decision record showing responsibility, honesty, fairness and the reasoning behind an action; do not infer character from compliance or teacher impressions.",
+          "fcsAlignment": "Collaborative Learning · Student Leadership · BPI portfolios",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 760,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: A concrete student account and corroborating work or decision record showing responsibility, honesty, fairness and the reasoning behind an action; do not infer character from compliance or teacher impressions."
+              }
+            ]
+          },
+          "rating": 2,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "3.3",
+          "text": "Students examine a real or developmentally appropriate simulated conflict, accurately represent different perspectives, select a fair and responsible response, and explain its ethical justification and likely consequences.",
+          "rating": 2,
+          "demo": true,
+          "studentEvidence": "A perspective comparison and justified response, followed by reflection on consequences where an action is taken; participation in service or leadership alone does not satisfy the indicator."
+        },
+        {
+          "kind": "Secondary",
+          "id": "3.4",
+          "text": "Students reflect on how their decisions and actions affect others.",
+          "rating": 2,
+          "demo": true
+        }
+      ],
+      "alignment": "Learner Agency, Self-Reflection, collaborative learning, community-based performance assessments, student leadership and BPI portfolios.",
+      "evidence": "Ethical case analyses, leadership projects, service-learning reflections, collaborative products and documented individual contributions.",
+      "outcomes": "Demonstrated ethical reasoning, responsible collaboration and application of ethical principles in authentic scenarios.",
+      "safeguard": "The district should assess demonstrated ethical reasoning and observable behaviors, not assign students a numerical rating of their personal morality or worth.",
+      "demo": true,
+      "rating": 2,
+      "access": {
+        "percent": 68,
+        "studentsWithAccess": 1360,
+        "k12Population": 2000,
+        "demo": true
+      }
+    },
+    {
+      "id": 4,
+      "title": "Civic Knowledge and Citizenship",
+      "question": "Are our students developing the knowledge and skills necessary to participate responsibly in their community and constitutional republic?",
+      "expectation": "All students develop civic knowledge and apply that knowledge through meaningful investigations of government, citizenship and community issues.",
+      "indicators": [
+        {
+          "kind": "Priority",
+          "id": "4.1",
+          "text": "Students apply civic knowledge and Kentucky Connections to investigate a community issue and develop an evidence-based proposal.",
+          "studentEvidence": "Civic research, policy analyses or community improvement proposals grounded in sources and constitutional understanding.",
+          "fcsAlignment": "Kentucky Connections · Interdisciplinary Learning · Social Studies Priority Standards",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 630,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Civic research, policy analyses or community improvement proposals grounded in sources and constitutional understanding."
+              }
+            ]
+          },
+          "rating": 2,
+          "demo": true
+        },
+        {
+          "kind": "Priority",
+          "id": "4.2",
+          "text": "Students deliberate using evidence, consider different perspectives and communicate an informed civic position to an authentic audience.",
+          "studentEvidence": "Mock hearing testimony, civic presentations or discussion evidence with reasoned responses to other perspectives.",
+          "fcsAlignment": "Communication BPI · Community partnerships · Community impact challenges",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 540,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Mock hearing testimony, civic presentations or discussion evidence with reasoned responses to other perspectives."
+              }
+            ]
+          },
+          "rating": 2,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "4.3",
+          "text": "Students use historical and civic sources to explain how Kentucky institutions operate within the constitutional republic, distinguish the roles and checks of the three branches, and connect a relevant right, responsibility or historical development to a public issue.",
+          "rating": 2,
+          "demo": true,
+          "studentEvidence": "A source-supported explanation, annotated institutional model or civic case analysis showing accurate institutional relationships and relevant historical context; assess civic reasoning, not political agreement."
+        },
+        {
+          "kind": "Secondary",
+          "id": "4.4",
+          "text": "Students engage an appropriate community institution or audience about a public issue, explain the relevant civic process and responsibilities, and use evidence and multiple perspectives to propose or carry out a justified civic contribution.",
+          "rating": 2,
+          "demo": true,
+          "studentEvidence": "A student-authored proposal, public explanation or action record and reflection on the institution's role and response; a visit, contact or attendance record alone is insufficient."
+        }
+      ],
+      "alignment": "Kentucky Connections, Interdisciplinary Learning, social studies Priority Standards, Communication BPI, community impact challenges and community partnerships.",
+      "evidence": "Mock legislative hearings, civic research, public presentations, policy analyses and community improvement proposals.",
+      "outcomes": "Civic knowledge, constitutional understanding, evidence-based civic reasoning and application of civic concepts.",
+      "safeguard": "Assess knowledge, reasoning and evidence, not a student's political beliefs or ideological agreement.",
+      "demo": true,
+      "rating": 2,
+      "access": {
+        "percent": 62,
+        "studentsWithAccess": 1240,
+        "k12Population": 2000,
+        "demo": true
+      }
+    },
+    {
+      "id": 5,
+      "title": "Health, Well-Being and Self-Knowledge",
+      "question": "Are our students developing the knowledge, habits and self-awareness necessary to lead healthy and fulfilling lives?",
+      "expectation": "All students experience supportive learning environments and develop the knowledge and skills necessary to understand and support their physical, mental, social and emotional well-being.",
+      "indicators": [
+        {
+          "kind": "Priority",
+          "id": "5.1",
+          "text": "Students explain age-appropriate relationships among physical health, mental and emotional wellness, daily habits and healthy relationships, evaluate a health-information source, and apply accurate knowledge to a fictional or voluntarily selected wellness situation.",
+          "studentEvidence": "An accessible explanation or case analysis using credible health information and distinguishing helpful choices from unsupported claims; personal symptoms, diagnoses or private health disclosures are not required.",
+          "fcsAlignment": "Thriving Learners · Student Experience Surveys · Learner Agency",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 880,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: An accessible explanation or case analysis using credible health information and distinguishing helpful choices from unsupported claims; personal symptoms, diagnoses or private health disclosures are not required."
+              }
+            ]
+          },
+          "rating": 5,
+          "demo": true
+        },
+        {
+          "kind": "Priority",
+          "id": "5.2",
+          "text": "Students apply health and wellness knowledge in age-appropriate performance tasks and explain strategies for well-being and accessing trusted support.",
+          "studentEvidence": "Wellness learning products, health-related demonstrations or resource guides explaining evidence-based choices; no personal health disclosure required.",
+          "fcsAlignment": "Health Education · Physical Education · Self-Reflection",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 790,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Wellness learning products, health-related demonstrations or resource guides explaining evidence-based choices; no personal health disclosure required."
+              }
+            ]
+          },
+          "rating": 3,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "5.3",
+          "text": "Students recognize strengths, needs and contextual factors relevant to personal physical or mental wellness and explain why a suitable self-management strategy or support would fit those needs, using a voluntary personal example or a fictional case.",
+          "rating": 4,
+          "demo": true,
+          "studentEvidence": "A wellness self-knowledge explanation or scenario-based reflection linking a specific strength or need to an appropriate strategy or support; score knowledge and reasoning, not actual health status or general academic goal-setting."
+        },
+        {
+          "kind": "Secondary",
+          "id": "5.4",
+          "text": "Students identify appropriate trusted adults and support routes for an age-appropriate wellness concern, demonstrate how to request help clearly, and explain a safe next step if the first source of help is unavailable or ineffective.",
+          "rating": 3,
+          "demo": true,
+          "studentEvidence": "A role-play, accessible help-seeking script or scenario response showing who to contact, how to communicate a concern and an alternative route; actual service receipt and effectiveness are evaluated separately under Health and Well-Being."
+        }
+      ],
+      "alignment": "Thriving Learners, Vibrant Ecosystem, student experience surveys, physical education, health education, learner agency and self-reflection.",
+      "evidence": "Age-appropriate wellness knowledge demonstrations, personal goal-setting, student voice, support-access surveys and health-related performance tasks.",
+      "outcomes": "Health literacy, self-management knowledge, school connectedness, attendance trends and student-reported well-being.",
+      "safeguard": "Students should never receive lower accountability ratings because they have a disability, mental health condition, illness or other personal circumstance.",
+      "demo": true,
+      "rating": 4,
+      "access": {
+        "percent": 87,
+        "studentsWithAccess": 1740,
+        "k12Population": 2000,
+        "demo": true
+      }
+    },
+    {
+      "id": 6,
+      "title": "Arts, Culture and Heritage",
+      "question": "Are our students experiencing the arts, developing their creativity and understanding their cultural and historical heritage?",
+      "expectation": "All students have meaningful opportunities to experience, create, interpret and appreciate the arts and explore their cultural and historical heritage.",
+      "indicators": [
+        {
+          "kind": "Priority",
+          "id": "6.1",
+          "text": "Students create, perform, interpret or respond to artistic work and use critique to improve and explain their creative choices.",
+          "studentEvidence": "Performances, visual art, exhibitions or creative portfolios with drafts, feedback and artist reflections.",
+          "fcsAlignment": "Creativity and Innovation BPI · BRIDGE Performance Assessments · Digital portfolios",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 690,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Performances, visual art, exhibitions or creative portfolios with drafts, feedback and artist reflections."
+              }
+            ]
+          },
+          "rating": 1,
+          "demo": true
+        },
+        {
+          "kind": "Priority",
+          "id": "6.2",
+          "text": "Students investigate their own or a studied cultural and historical heritage, interpret credible sources and multiple perspectives in context, and create an original explanation or product showing the significance of a tradition, work, place or event.",
+          "studentEvidence": "A contextualized, source-supported interpretation or original product with a student explanation of historical and cultural significance; assess understanding rather than cultural conformity or willingness to disclose identity.",
+          "fcsAlignment": "Kentucky Connections · Interdisciplinary Learning · Community-connected learning",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 610,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: A contextualized, source-supported interpretation or original product with a student explanation of historical and cultural significance; assess understanding rather than cultural conformity or willingness to disclose identity."
+              }
+            ]
+          },
+          "rating": 1,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "6.3",
+          "text": "Students apply artistic and creative processes across content areas.",
+          "rating": 1,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "6.4",
+          "text": "Students use an artistic work, cultural institution, local artist, historical resource or community tradition to interpret meaning, explain relevant cultural or historical context, and justify its significance using features or sources.",
+          "rating": 1,
+          "demo": true,
+          "studentEvidence": "An annotated interpretation, recorded explanation or creative response with a justified account of significance; attendance, a field trip or contact with an artist alone is insufficient."
+        }
+      ],
+      "alignment": "Creativity and Innovation BPI, Kentucky Connections, Interdisciplinary Learning, community-connected learning, BRIDGE Performance Assessments and digital portfolios.",
+      "evidence": "Musical performances, visual art, historical documentaries, oral histories, theatrical productions and creative exhibitions.",
+      "outcomes": "Artistic proficiency, creative expression, cultural and historical understanding and application of creative processes.",
+      "safeguard": "",
+      "demo": true,
+      "rating": 3,
+      "access": {
+        "percent": 71,
+        "studentsWithAccess": 1420,
+        "k12Population": 2000,
+        "demo": true
+      }
+    },
+    {
+      "id": 7,
+      "title": "Career and Life Readiness",
+      "question": "Are our students prepared to make informed decisions about their future and successfully pursue their chosen pathways?",
+      "expectation": "All students develop an understanding of their strengths, interests, opportunities and future aspirations while demonstrating the knowledge and skills necessary for success beyond high school.",
+      "indicators": [
+        {
+          "kind": "Priority",
+          "id": "7.1",
+          "text": "Students compare at least two developmentally appropriate future pathways using reliable information about interests, capabilities, entry expectations, preparation and practical constraints, then justify a next-step plan and revise it when relevant evidence changes.",
+          "studentEvidence": "A pathway comparison and justified preparation or transition plan with source references and a rationale; consider college, technical education, employment, entrepreneurship and military service as appropriate, without privileging one route.",
+          "fcsAlignment": "BPI Websites · My Professional Showcase · Individual Learning Plans",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 1000,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: A pathway comparison and justified preparation or transition plan with source references and a rationale; consider college, technical education, employment, entrepreneurship and military service as appropriate, without privileging one route."
+              }
+            ]
+          },
+          "rating": 5,
+          "demo": true
+        },
+        {
+          "kind": "Priority",
+          "id": "7.2",
+          "text": "Students apply academic knowledge and BRIDGE transferable skills to an authentic career-connected challenge and communicate their work to an audience.",
+          "studentEvidence": "Industry-based projects, work-based learning products or capstone presentations showing decisions, feedback and revision.",
+          "fcsAlignment": "BRIDGE Performance Indicators · BRIDGE Performance Assessments · Career and Technical Education",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 1000,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Industry-based projects, work-based learning products or capstone presentations showing decisions, feedback and revision."
+              }
+            ]
+          },
+          "rating": 5,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "7.3",
+          "text": "Students explore multiple career and postsecondary pathways.",
+          "rating": 5,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "7.4",
+          "text": "Students curate and communicate evidence of their developing readiness.",
+          "rating": 5,
+          "demo": true
+        }
+      ],
+      "alignment": "BRIDGE Performance Indicators, BRIDGE Performance Assessments, BPI Websites, My Professional Showcase, career and technical education, Individual Learning Plans and Presentations of Learning.",
+      "evidence": "Industry-based projects, career investigations, professional portfolios, work-based learning products, interviews and capstone presentations.",
+      "outcomes": "Postsecondary readiness, industry credentials, transferable skill proficiency, successful transitions and postsecondary participation.",
+      "safeguard": "",
+      "demo": true,
+      "rating": 5,
+      "access": {
+        "percent": 100,
+        "studentsWithAccess": 2000,
+        "k12Population": 2000,
+        "demo": true
+      }
+    },
+    {
+      "id": 8,
+      "title": "Academic Excellence and Competitiveness",
+      "question": "Are our students developing the academic knowledge and transferable skills necessary to succeed alongside students from across the nation?",
+      "expectation": "All students experience rigorous, grade-level learning and demonstrate academic growth, mastery and the ability to transfer their learning to unfamiliar situations.",
+      "indicators": [
+        {
+          "kind": "Priority",
+          "id": "8.1",
+          "text": "Students engage in sustained, standards-aligned academic work that requires the disciplinary knowledge and level of thinking expected for their grade or course, explain substantive reasoning, and pursue appropriately advanced challenge when they already demonstrate the expected learning.",
+          "studentEvidence": "Individual work and explanation showing the intended standard, cognitive demand, disciplinary accuracy and appropriate challenge; record scaffolds and accommodations without lowering the expectation or equating task difficulty with rigor.",
+          "fcsAlignment": "Guaranteed and Viable Curriculum · Priority Standards · Proficiency Scales · Workshop Model",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 860,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Individual work and explanation showing the intended standard, cognitive demand, disciplinary accuracy and appropriate challenge; record scaffolds and accommodations without lowering the expectation or equating task difficulty with rigor."
+              }
+            ]
+          },
+          "rating": 1,
+          "demo": true
+        },
+        {
+          "kind": "Priority",
+          "id": "8.2",
+          "text": "Students independently transfer academic knowledge and skills to unfamiliar problems through interdisciplinary BRIDGE Performance Assessments.",
+          "studentEvidence": "Authentic performance products with reasoning, disciplinary knowledge and reflections explaining transfer to a new context.",
+          "fcsAlignment": "Interdisciplinary Learning · BRIDGE Performance Assessments · Measures of Quality",
+          "studentGoal": 100,
+          "reach": {
+            "studentsExperiencing": 740,
+            "studentsReviewed": 1000,
+            "population": "sample",
+            "period": "Illustrative reporting period",
+            "verified": false,
+            "demo": true,
+            "evidence": [
+              {
+                "title": "Illustrative reviewed work: Authentic performance products with reasoning, disciplinary knowledge and reflections explaining transfer to a new context."
+              }
+            ]
+          },
+          "rating": 5,
+          "demo": true
+        },
+        {
+          "kind": "Secondary",
+          "id": "8.3",
+          "text": "Students explain relationships among important disciplinary concepts and demonstrate that understanding in more than one learning experience, including a later demonstration after initial instruction, using accurate knowledge and defensible reasoning.",
+          "rating": 4,
+          "demo": true,
+          "studentEvidence": "At least two concept-linked demonstrations, including a later task, and a student explanation of the conceptual relationship; document the interval and assistance. Scale familiarity, revision activity and a course grade alone are insufficient."
+        },
+        {
+          "kind": "Secondary",
+          "id": "8.4",
+          "text": "Students whose work indicates a need for support or greater challenge experience a targeted academic response while retaining access to rigorous content, then demonstrate the intended learning or deeper disciplinary reasoning in follow-up work.",
+          "rating": 4,
+          "demo": true,
+          "studentEvidence": "Before-and-follow-up student work linked to the identified academic need, the response provided and the intended challenge. Report support and extension/acceleration separately; provision, tutoring attendance or assignment of harder work alone does not demonstrate benefit."
+        }
+      ],
+      "alignment": "Guaranteed and Viable Curriculum, Kentucky Priority Standards, Proficiency Scales, Workshop Model, Interdisciplinary Learning, i-Ready, BRIDGE Performance Assessments and Measures of Quality.",
+      "evidence": "Grade-level work samples, interdisciplinary projects, performance assessments, growth portfolios and independent demonstrations of mastery.",
+      "outcomes": "Academic growth, grade-level mastery, nationally normed assessments, state assessment results and transfer-task proficiency.",
+      "safeguard": "Local performance assessments alone cannot establish national competitiveness. That claim requires appropriate external benchmarks or comparability evidence.",
+      "demo": true,
+      "rating": 4,
+      "access": {
+        "percent": 84,
+        "studentsWithAccess": 1680,
+        "k12Population": 2000,
+        "demo": true
+      }
+    }
+  ],
+  "dimensionIndicators": [
+    {
+      "dimension": "Growth",
+      "id": "G1",
+      "priority": "Primary",
+      "classification": "Outcome",
+      "title": "Measurable Progress from a Starting Point",
+      "definition": "Students demonstrate a documented change in the targeted knowledge or skill between an established starting point and a later, defensibly comparable demonstration.",
+      "studentEvidence": "Comparable initial and later individual work scored against the same learning expectation and criteria; record task demand, interval, assistance and accommodations.",
+      "measurementRule": "Students with sufficient comparable evidence meeting the defined progress criterion / students with sufficient comparable evidence. Report evidence coverage against all eligible students separately.",
+      "boundary": "Do not equate assessment completion, one revised assignment or current achievement level with growth. Include continued growth for students already proficient.",
+      "primaryOwner": "Growth",
+      "sourceConnections": "thriving-1"
+    },
+    {
+      "dimension": "Growth",
+      "id": "G2",
+      "priority": "Primary",
+      "classification": "Learner experience",
+      "title": "Substantive Improvement through Feedback",
+      "definition": "Students use specific, criterion-referenced feedback to make a substantive change to reasoning, accuracy, explanation or performance and explain why the revision is stronger.",
+      "studentEvidence": "Original work, specific feedback, revised work and a student explanation tied to the learning criterion.",
+      "measurementRule": "Students with a completed, qualifying feedback-use cycle / students scheduled for the reviewed cycle; show evidence coverage and missing reviews separately.",
+      "boundary": "A completed revision is not automatically generalized learning growth; evaluate the particular improvement demonstrated.",
+      "primaryOwner": "Growth",
+      "sourceConnections": "feedback-3; feedback-4"
+    },
+    {
+      "dimension": "Growth",
+      "id": "G3",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Monitoring and Explaining Progress",
+      "definition": "Across a documented learning interval, students compare earlier and current evidence, explain what changed against a learning expectation, and identify the strategy or support associated with that change.",
+      "studentEvidence": "A student conference, accessible reflection or annotated evidence comparison with dated work.",
+      "measurementRule": "Students completing an evidence-based progress explanation / students scheduled for the reviewed interval.",
+      "boundary": "Judge the accuracy of the evidence-based account rather than confidence, fluency or completion of a reflection form.",
+      "primaryOwner": "Growth",
+      "sourceConnections": "support-3"
+    },
+    {
+      "dimension": "Growth",
+      "id": "G4",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Responsive Adjustments that Advance Learning",
+      "definition": "Students experience an instructional adjustment matched to a specific learning need or need for greater challenge, and follow-up work shows whether the adjustment advanced the intended learning.",
+      "studentEvidence": "Initial work, identified need, documented adjustment, follow-up work and a brief student explanation.",
+      "measurementRule": "Students whose reviewed adjustment cycle shows the intended learning response / students whose adjustment cycles are due for review; report missing follow-up separately.",
+      "boundary": "Separate students needing support from students needing extension. Delivery or attendance alone is not learning benefit.",
+      "primaryOwner": "Growth",
+      "sourceConnections": "support-1; support-6; capacity 8.4"
+    },
+    {
+      "dimension": "Mastery",
+      "id": "M1",
+      "priority": "Primary",
+      "classification": "Outcome",
+      "title": "Independent Proficiency on Priority Standards",
+      "definition": "Students independently demonstrate the knowledge, skills and cognitive demand of an identified Kentucky Priority Standard through sufficient, aligned individual evidence.",
+      "studentEvidence": "More than one credible demonstration against shared criteria; document the independence, instructional assistance and required accommodations for each claim.",
+      "measurementRule": "Reviewed student-standard records meeting the stated proficiency rule / eligible student-standard records in the review; show incomplete evidence separately.",
+      "boundary": "A grade, task completion or familiarity with a scale does not establish proficiency. Required accommodations do not invalidate independence.",
+      "primaryOwner": "Mastery",
+      "sourceConnections": "thriving-2"
+    },
+    {
+      "dimension": "Mastery",
+      "id": "M2",
+      "priority": "Primary",
+      "classification": "Outcome",
+      "title": "Independent Application and Transfer",
+      "definition": "Students independently select and apply relevant academic knowledge and skills to an unfamiliar problem and explain the reasoning that makes the application appropriate.",
+      "studentEvidence": "An unfamiliar task, individual solution or performance, and explanation; record task novelty and assistance.",
+      "measurementRule": "Reviewed student transfer demonstrations meeting the aligned criteria / eligible demonstrations in the review.",
+      "boundary": "This is a secondary connection to capacity 8.2, not a second independent success count from the same demonstration.",
+      "primaryOwner": "capacity 8.2",
+      "sourceConnections": "capacity 8.2"
+    },
+    {
+      "dimension": "Mastery",
+      "id": "M3",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Explaining Proficient Work",
+      "definition": "Students compare examples against an aligned Proficiency Scale or shared criteria, identify features that meet or do not meet the expectation, and justify a quality judgment with evidence.",
+      "studentEvidence": "Annotated examples, discussion or an accessible explanation using the actual criteria.",
+      "measurementRule": "Students making a defensible criterion-based judgment / students scheduled for the exemplar-analysis cycle.",
+      "boundary": "Explaining quality is a precursor to mastery, not proof of a student's own proficiency.",
+      "primaryOwner": "Mastery",
+      "sourceConnections": "scales"
+    },
+    {
+      "dimension": "Mastery",
+      "id": "M4",
+      "priority": "Secondary",
+      "classification": "Outcome",
+      "title": "Sustained Understanding",
+      "definition": "Students demonstrate accurate understanding of important disciplinary concepts across multiple learning experiences, including a later demonstration after initial instruction.",
+      "studentEvidence": "At least two concept-linked individual demonstrations, including a later task, with interval and assistance documented.",
+      "measurementRule": "Reviewed student-concept records meeting the sustained-understanding rule / eligible student-concept records; report insufficient evidence separately.",
+      "boundary": "A direct secondary connection to capacity 8.3. A later copied or rehearsed response is not sufficient evidence of durable understanding.",
+      "primaryOwner": "capacity 8.3",
+      "sourceConnections": "capacity 8.3"
+    },
+    {
+      "dimension": "Readiness",
+      "id": "R1",
+      "priority": "Primary",
+      "classification": "Outcome",
+      "title": "Readiness for the Next Educational Transition",
+      "definition": "Students demonstrate the knowledge, skills and independence required for an identified next grade, course, pathway or opportunity and explain remaining preparation needs.",
+      "studentEvidence": "A transition-aligned performance or work set, student explanation and gap/next-step record; use developmentally appropriate expectations.",
+      "measurementRule": "Students meeting the defined next-transition readiness criteria / students at that transition; show evidence coverage separately.",
+      "boundary": "Set distinct criteria for different transitions. A suggested review at grades 5, 8, 10 and 12 is not an already adopted district requirement.",
+      "primaryOwner": "Readiness",
+      "sourceConnections": "thriving-3"
+    },
+    {
+      "dimension": "Readiness",
+      "id": "R2",
+      "priority": "Primary",
+      "classification": "Outcome",
+      "title": "Transferable Capabilities in Authentic Challenges",
+      "definition": "Students apply identified BRIDGE transferable capabilities with academic learning in an authentic challenge, justify their choices and demonstrate their individual contribution.",
+      "studentEvidence": "Individual evidence from a BRIDGE task with criterion-specific BPI judgments and student explanation.",
+      "measurementRule": "Students meeting the identified readiness-capability criteria / students in the reviewed challenge cycle.",
+      "boundary": "Use capability-specific criteria. One authentic product does not establish every capacity, BPI or readiness expectation.",
+      "primaryOwner": "Readiness",
+      "sourceConnections": "work-5; capacity 7.2"
+    },
+    {
+      "dimension": "Readiness",
+      "id": "R3",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Informed Pathway Decisions",
+      "definition": "Students compare developmentally appropriate education or career pathways and explain how reliable information informs a justified preparation decision.",
+      "studentEvidence": "A pathway comparison and plan addressing relevant entry requirements, preparation and practical constraints.",
+      "measurementRule": "Students completing a qualifying evidence-based pathway decision / eligible students in the reviewed planning cycle.",
+      "boundary": "Primary ownership is capacity 7.1. General academic goal-setting belongs to Agency, not this indicator.",
+      "primaryOwner": "capacity 7.1",
+      "sourceConnections": "capacity 7.1"
+    },
+    {
+      "dimension": "Readiness",
+      "id": "R4",
+      "priority": "Secondary",
+      "classification": "Outcome",
+      "title": "Defending Evidence of Readiness",
+      "definition": "Students select and independently explain credible evidence of readiness for an identified next step, respond to questions and identify a remaining gap or action.",
+      "studentEvidence": "A presentation, conversation or accessible defense of selected artifacts against explicit next-step criteria.",
+      "measurementRule": "Students meeting the readiness-defense criteria / students scheduled for the reviewed cycle.",
+      "boundary": "A website, credential, artifact count or completed presentation alone is insufficient. Use age-appropriate alternatives before grade 3.",
+      "primaryOwner": "Readiness",
+      "sourceConnections": "work-3; capacity 7.4"
+    },
+    {
+      "dimension": "Agency",
+      "id": "A1",
+      "priority": "Primary",
+      "classification": "Learner experience",
+      "title": "Understanding Learning Purpose and Success",
+      "definition": "Students explain the intended learning, why it matters and the evidence that would demonstrate success, using their own words or an accessible communication mode.",
+      "studentEvidence": "A conference or response linked to the actual task, purpose and shared success criteria.",
+      "measurementRule": "Students providing an accurate purpose-and-success explanation / students in the reviewed learning cycle.",
+      "boundary": "A displayed target or memorized statement alone does not demonstrate understanding. Reuse evidence from the learning-purpose indicator.",
+      "primaryOwner": "Agency",
+      "sourceConnections": "standards"
+    },
+    {
+      "dimension": "Agency",
+      "id": "A2",
+      "priority": "Primary",
+      "classification": "Learner experience",
+      "title": "Meaningful Influence over Learning",
+      "definition": "Students make an informed decision about a learning question, approach or demonstration, show how the decision changed the experience, and explain how it serves the learning purpose.",
+      "studentEvidence": "A student decision record, resulting work and explanation of its effect, including the response to student input.",
+      "measurementRule": "Students with a documented, meaningful influence-and-effect cycle / students in the reviewed cycle.",
+      "boundary": "Selecting a decorative format, compliance or choosing from a menu without meaningful influence is insufficient.",
+      "primaryOwner": "Agency",
+      "sourceConnections": "voice-1; voice-2"
+    },
+    {
+      "dimension": "Agency",
+      "id": "A3",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Goal-Setting, Monitoring and Strategic Adjustment",
+      "definition": "Students set a specific learning goal using evidence, select a strategy, monitor subsequent work and adjust their approach when the evidence indicates a need.",
+      "studentEvidence": "Dated goal, strategy, work checkpoints and a justified adjustment or justified decision to continue.",
+      "measurementRule": "Students completing an evidence-informed goal-and-adjustment cycle / students scheduled for the reviewed cycle.",
+      "boundary": "Judge decisions and use of evidence, not whether a student achieved an externally assigned goal or completed a planning form.",
+      "primaryOwner": "Agency",
+      "sourceConnections": "support-3; thriving-agency"
+    },
+    {
+      "dimension": "Agency",
+      "id": "A4",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Communicating Needs and Shaping Support",
+      "definition": "Students explain a learning need, request or negotiate an appropriate support, and describe how the response affected their ability to pursue the learning expectation.",
+      "studentEvidence": "An accessible student conference, support decision and follow-up student explanation with work where relevant.",
+      "measurementRule": "Students whose reviewed learning-support request includes influence, response and follow-up / requests due for follow-up; report unresolved cases.",
+      "boundary": "Agency concerns student influence over learning support. Personal wellness help-seeking skills belong to capacity 5.4; lived support access belongs to HW3.",
+      "primaryOwner": "Agency",
+      "sourceConnections": "thriving-agency; support-1"
+    },
+    {
+      "dimension": "Health and Well-Being",
+      "id": "HW1",
+      "priority": "Primary",
+      "classification": "Learner experience",
+      "title": "Physical and Emotional Safety",
+      "definition": "Students experience physically and emotionally safe learning environments, can express a concern without fear of retaliation, and report that concerns receive a respectful response.",
+      "studentEvidence": "Confidential, developmentally accessible student experience responses, interviews and documented follow-up on concerns; triangulate environment reviews.",
+      "measurementRule": "Students providing favorable evidence against the defined safety-experience criteria / students with valid responses; report response coverage and unresolved concerns separately.",
+      "boundary": "Discipline counts, attendance or fewer reports are not direct safety measures. Never reward suppression of concerns.",
+      "primaryOwner": "Health and Well-Being",
+      "sourceConnections": "thriving-4"
+    },
+    {
+      "dimension": "Health and Well-Being",
+      "id": "HW2",
+      "priority": "Primary",
+      "classification": "Learner experience",
+      "title": "Belonging and Supportive Relationships",
+      "definition": "Students report being valued, respected and included, identify a trusted relationship, and describe how adults or peers support their participation in learning.",
+      "studentEvidence": "Confidential student voice with examples of respect, inclusion and supportive relationships, reviewed across settings.",
+      "measurementRule": "Students reporting the defined belonging-and-relationship experience / students with valid responses; report coverage and disparities.",
+      "boundary": "Health literacy, compliant behavior or joining an activity does not establish belonging. Do not require students to name adults publicly.",
+      "primaryOwner": "Health and Well-Being",
+      "sourceConnections": "thriving-4"
+    },
+    {
+      "dimension": "Health and Well-Being",
+      "id": "HW3",
+      "priority": "Primary",
+      "classification": "Learner experience",
+      "title": "Access to Responsive Support",
+      "definition": "Students who seek or are identified as needing support can access an appropriate response and receive follow-up to determine whether it addressed the barrier to participation or learning.",
+      "studentEvidence": "Confidential student/family feedback and minimal service-response records showing request, response and follow-up without unnecessary clinical detail.",
+      "measurementRule": "Support cases receiving the defined responsive-access and follow-up process / cases due for response or review; publish timeliness separately once local standards are adopted.",
+      "boundary": "Knowledge of available supports is not actual access. An increase in help-seeking can signal trust; fewer referrals is not the goal.",
+      "primaryOwner": "Health and Well-Being",
+      "sourceConnections": "thriving-4"
+    },
+    {
+      "dimension": "Health and Well-Being",
+      "id": "HW4",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Physical Conditions for Wellness and Participation",
+      "definition": "Students experience accessible physical conditions and reasonable opportunities for hydration, nutrition, movement and necessary physical supports that allow participation in learning.",
+      "studentEvidence": "Student experience responses, accessibility/environment checks and follow-up on identified barriers.",
+      "measurementRule": "Students with sufficient evidence that the defined physical conditions are available and usable / students reviewed; report coverage separately.",
+      "boundary": "Do not use body size, diagnosis, fitness ranking or private health status as accountability scores. Conditions and participation are the focus.",
+      "primaryOwner": "Health and Well-Being",
+      "sourceConnections": "thriving-4"
+    },
+    {
+      "dimension": "Health and Well-Being",
+      "id": "HW5",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Manageable Demands and Emotional Support",
+      "definition": "Students describe manageable learning demands, respectful responses to difficulty and access to an appropriate emotional support when school-related demands create a barrier.",
+      "studentEvidence": "Confidential student voice about demands and support, plus response-and-follow-up evidence when concerns are raised.",
+      "measurementRule": "Students reporting the defined manageable-demand and supportive-response experience / students with valid responses; show coverage and unresolved barriers.",
+      "boundary": "This is an experience measure, not a clinical screening or diagnosis. Challenging learning and supportive conditions can coexist.",
+      "primaryOwner": "Health and Well-Being",
+      "sourceConnections": "thriving-4"
+    },
+    {
+      "dimension": "Health and Well-Being",
+      "id": "HW6",
+      "priority": "Secondary",
+      "classification": "Learner experience",
+      "title": "Meaningful Connection to Learning and School",
+      "definition": "Students describe a meaningful connection to learning or the school community, identify opportunities to participate on equitable terms and explain what helps or prevents their participation.",
+      "studentEvidence": "Student accounts of meaningful learning/relationships and accessible participation, triangulated with work or activity evidence when appropriate.",
+      "measurementRule": "Students reporting the defined connection-and-participation experience / students with valid responses; report response coverage and barriers.",
+      "boundary": "Attendance and activity participation are contextual signals, not direct proof of engagement, connection or well-being.",
+      "primaryOwner": "Health and Well-Being",
+      "sourceConnections": "thriving-4"
+    }
+  ],
+  "measurementRequirements": [
+    "Set reporting period, eligible population, review schedule and criterion-specific success rules before operational use.",
+    "Report opportunity, meaningful experience, quality and student demonstration separately.",
+    "Report missing evidence and response coverage separately from unsuccessful performance.",
+    "Disaggregate appropriately by school, grade, subject and relevant student groups; preserve confidentiality and accessible participation.",
+    "Calibrate reviewers and pilot evidence rules; no empirical reliability or validity is claimed.",
+    "Assign one primary owner per claim; shared artifacts require distinct criteria and must not be counted as independent repeated successes."
+  ]
+}
