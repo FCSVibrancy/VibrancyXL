@@ -390,10 +390,10 @@
       "id": "PEL.4",
       "area": "PEL",
       "title": "Preparing for Life's Next Steps",
-      "community": "Every student approaching a major change, such as entering a new school, moving to middle or high school, or graduating, receives personalized guidance, preparation, and support to help them confidently navigate their next steps.",
-      "professionalTitle": "Personalized transitions",
-      "professional": "All students approaching significant transitions receive personalized preparation, exploration of their next environment, transition strategies, and supportive connections, with follow-up where feasible.",
-      "measure": "Eligible transitioning students receiving the defined transition process.",
+      "community": "Every student receives personalized support through a well-developed school transition plan that is put into practice: from grade 5 or 6 into middle school, from grade 8 into high school, and from high school into college, training, military service, employment, or other adult pathways. Students and families know the next steps, connect with people and resources in the next setting, and receive follow-up as needs emerge.",
+      "professionalTitle": "Operational school transition plans and individualized transition supports",
+      "professional": "Each school develops, implements, and regularly reviews written transition plans for elementary-to-middle school (grade 5 or 6, as applicable), grade 8-to-high school, and high school-to-postsecondary education, training, apprenticeships, military service, employment, or other adult pathways. Plans identify responsible staff, partner-school and receiving-organization coordination, timelines, student and family communication, orientation and connection activities, access and accommodation needs, referral procedures, and follow-up. Schools use student and family feedback and transition evidence to improve implementation. Individualized supports align with student goals and ILPs and applicable disability transition requirements. These operational-plan expectations are local commitments, not a claim that 704 KAR 3:305 prescribes every listed activity.",
+      "measure": "Student reach: transitioning students receiving the defined preparation, personalized planning, connections, and due follow-up divided by all students in the applicable transition cohort. Review elementary-to-middle, middle-to-high, and high-school-exit cohorts separately. School-plan readiness is separate evidence: current written plan, assigned staff, scheduled activities, partner coordination, implementation records, and annual review. A plan's existence alone does not count as student receipt.",
       "percent": 45,
       "rating": null,
       "reportingPeriod": "Fictional demonstration data",
@@ -424,6 +424,29 @@
       "rating": null,
       "reportingPeriod": "Fictional demonstration data",
       "demo": true
+    },
+    {
+      "id": "PEL.7",
+      "area": "PEL",
+      "title": "An Individual Learning Plan That Grows With Me",
+      "community": "Every student in grades 6–12 develops an Individual Learning Plan (ILP) with guidance from school staff. Students, families, and school staff review and approve the plan at least once each year and update it as the student's interests, goals, learning progress, and support needs change. Beginning in grade 8, the plan connects learning goals, courses, and activities to the student's plans for education, training, and life after high school.",
+      "professionalTitle": "Individual Learning Plan development, annual review, and responsive revision",
+      "professional": "Kentucky minimum requirements: establish each student's ILP within the first 90 days of grade 6; provide middle- and high-school advising and career development; keep the plan readily available to the student and parents; and obtain review and approval at least annually by the student, parents, and school officials. Beginning in grade 8, align learning goals, required courses, electives, and extracurricular opportunities with academic and career interests and postsecondary goals. Advising includes postsecondary financial planning. Local commitment: revise the plan when reflection, academic progress, exploration experiences, changing interests or aspirations, and support needs indicate a change. The ILP complements, and does not replace, required disability transition services.",
+      "measure": "Eligible students: grades 6–12 with an ILP milestone due in the reporting window. Report the percentage receiving all applicable steps: timely establishment, documented annual student/parent/school review and approval, ready access, and indicated updates. Report initial establishment, annual review, and revisions separately for improvement. Document family outreach separately from completed approval. Public reporting uses aggregate data; no individual plans are displayed.",
+      "percent": 82,
+      "rating": null,
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true,
+      "sources": [
+        {
+          "label": "704 KAR 3:305, Section 2 — Kentucky ILP requirements",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/704/003/305/"
+        },
+        {
+          "label": "Kentucky Department of Education — Individual Learning Plans",
+          "url": "https://www.education.ky.gov/educational/compschcouns/ILP/Pages/default.aspx"
+        }
+      ]
     },
     {
       "id": "AOR.1",
