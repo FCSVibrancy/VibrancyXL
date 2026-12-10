@@ -166,3 +166,15 @@ Select a tile in the preview to show **Move up**, **Move down**, and **Delete ti
 ### Welcome entrance
 
 The root `index.html` is a black welcome screen with the supplied Fleming County Schools seal, Vibrancy wordmark, and welcome quote. Logos, text, and the Enter Vibrancy button fade in in sequence. After 14 seconds (starting once the logos load), the screen fades out over 900 ms and opens `home.html`, the original Google Sheets-driven tile homepage. The Enter Vibrancy link can continue sooner. Returning to the root during the same tab session goes straight to the homepage; a new session shows the entrance again. Reduced-motion preferences skip the animation. The plain link still works without JavaScript.
+
+## Thriving Learner: health and well-being
+
+`thriving-learner.html` is the native six-area dashboard linked from the homepage Thriving Learner tile. Desktop uses three columns and two rows; hovering highlights an area in yellow and opens its commitments. Click/tap keeps the window open; Escape or Close dismisses it. The old `health-and-wellbeing.html` route forwards to this dashboard.
+
+`data/thriving-commitments.json` contains the 33 community commitments, professional wording, measurement focus, original IDs, and six real-photo credits. The supplied community and revised professional PDFs are available under `assets/thriving/`.
+
+Each commitment's `percent` is initially `null` (Awaiting data); supply a verified number from 0–100 for the percentage of eligible students receiving that defined commitment. `reportingPeriod` is optional public period text. For daily physical activity use eligible student-days. For targeted supports use eligible students with identified needs or eligible referrals. Define access vs actual experience and qualifying frequency before entering results. No aggregate percentage is computed across commitments.
+
+`rating` is initially `null` (Awaiting evidence). Enter a separately reviewed implementation rating: 1 Not Started, 2 Needs Attention, 3 Building, 4 Improving, 5 Goal Reached. The SVG medallions and active colors match Vibrant Learning 8x. Reach never calculates an implementation rating.
+
+Photos are real illustrative stock photography from Pexels, not verified FCS students or evidence of district results. Exact source links and photographers are included in the data and displayed under About the photographs. Images are used under https://www.pexels.com/license/.
