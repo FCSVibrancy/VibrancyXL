@@ -42,11 +42,11 @@
       "professional": "Physical Health and Wellness",
       "theme": "health",
       "description": "Every student deserves access to the resources, knowledge, experiences, and support necessary to live a healthy and active life.",
-      "image": "assets/thriving/health.jpg",
-      "alt": "A student running through an outdoor activity course",
-      "photoTitle": "Active sportive girl running fast during break on playground near school",
-      "photoCredit": "Mary Taylor",
-      "photoSource": "https://www.pexels.com/photo/active-sportive-girl-running-fast-during-break-on-playground-near-school-5896820/"
+      "image": "assets/thriving/healthy-active-running.jpg",
+      "alt": "Five students running together on an outdoor school track",
+      "photoTitle": "Seventh Graders Running Together",
+      "photoCredit": "User-provided image",
+      "photoSource": "assets/thriving/healthy-active-running.jpg"
     },
     {
       "id": "PEL",
