@@ -82,9 +82,10 @@
       "professionalTitle": "School counselor access and developmental guidance",
       "professional": "All students have equitable, timely access to a full-time, certified school counselor without unnecessary barriers and receive regular individualized developmental conversations with their counselor, regardless of referral status.",
       "measure": "Report access coverage and receipt of individual conversations separately.",
-      "percent": null,
+      "percent": 100,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "SSC.2",
@@ -94,9 +95,10 @@
       "professionalTitle": "Trusted adult relationships",
       "professional": "All students experience regular, meaningful interactions with at least one student-identified trusted adult at school who knows their strengths, interests, aspirations, and needs.",
       "measure": "Student-confirmed trusted adult connection and recurring interactions.",
-      "percent": null,
+      "percent": 92,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "SSC.3",
@@ -106,9 +108,10 @@
       "professionalTitle": "Meaningful school participation",
       "professional": "All students receive personalized guidance and equitable opportunities to participate in at least one personally meaningful school activity, club, team, or community-building experience aligned with their interests. Student choice is respected.",
       "measure": "Track opportunity and actual participation separately.",
-      "percent": null,
+      "percent": 76,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "SSC.4",
@@ -118,9 +121,10 @@
       "professionalTitle": "Safety and reporting",
       "professional": "All students receive guidance and practice in recognizing and safely reporting bullying, harassment, discrimination, and threats to safety, with private reporting options, timely responses, and appropriate follow-up.",
       "measure": "Receipt of safety instruction; timely response to reported concerns.",
-      "percent": null,
+      "percent": 85,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "SSC.5",
@@ -130,9 +134,10 @@
       "professionalTitle": "Inclusive school community and belonging",
       "professional": "All students experience welcoming, respectful, inclusive daily learning environments and intentional opportunities to build positive peer relationships and contribute to their school community.",
       "measure": "Student feedback and evidence of inclusive peer experiences.",
-      "percent": null,
+      "percent": 98,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "EWR.1",
@@ -142,9 +147,10 @@
       "professionalTitle": "Universal social-emotional development",
       "professional": "All students receive regularly scheduled, developmentally appropriate social-emotional learning experiences through a comprehensive school counseling program using classroom, small-group, or individual approaches as appropriate.",
       "measure": "Receipt of the defined universal sequence; not mandatory individual therapy.",
-      "percent": null,
+      "percent": 88,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "EWR.2",
@@ -154,9 +160,10 @@
       "professionalTitle": "Emotional regulation and resilience",
       "professional": "All students learn, practice, apply, and reflect on strategies for recognizing emotions, managing stress, coping with setbacks, and adapting to challenges.",
       "measure": "Participation in guided practice and reflection, not lesson attendance alone.",
-      "percent": null,
+      "percent": 64,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "EWR.3",
@@ -166,9 +173,10 @@
       "professionalTitle": "Healthy relationships and interpersonal skills",
       "professional": "All students participate in authentic experiences to practice empathy, respectful communication, personal boundaries, and constructive conflict resolution.",
       "measure": "Participation in age-appropriate interpersonal skill practice.",
-      "percent": null,
+      "percent": 79,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "EWR.4",
@@ -178,9 +186,10 @@
       "professionalTitle": "Mental health literacy and specialized support",
       "professional": "All students receive age-appropriate guidance to recognize when additional mental health support may be needed, reduce stigma, and locate qualified help. Students with identified needs receive appropriate referral assistance.",
       "measure": "Universal literacy experience and targeted referral follow-up reported separately.",
-      "percent": null,
+      "percent": 91,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "EWR.5",
@@ -190,9 +199,10 @@
       "professionalTitle": "Digital well-being",
       "professional": "All students practice healthy technology habits, managing digital distractions, and responding to harmful online interactions, and explore how digital experiences affect relationships and well-being.",
       "measure": "Receipt of practical digital wellness experiences.",
-      "percent": null,
+      "percent": 47,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "VAG.1",
@@ -202,9 +212,10 @@
       "professionalTitle": "Student voice and meaningful influence",
       "professional": "All students receive meaningful opportunities to share perspectives, propose improvements, co-design solutions, and influence school decisions, with feedback explaining how their input was considered.",
       "measure": "Participation in a feedback-to-action cycle.",
-      "percent": null,
+      "percent": 83,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "VAG.2",
@@ -214,9 +225,10 @@
       "professionalTitle": "Self-awareness and personal identity",
       "professional": "All students participate in personalized experiences to recognize their strengths, understand their values, identify areas for growth, and reflect on who they are becoming.",
       "measure": "Receipt of guided self-discovery and reflection experiences.",
-      "percent": null,
+      "percent": 72,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "VAG.3",
@@ -226,9 +238,10 @@
       "professionalTitle": "Student-owned goals and personal growth",
       "professional": "All students receive individualized guidance to set meaningful academic and personal development goals, develop strategies, review evidence of progress, and revise their goals.",
       "measure": "Completion of a student-owned goal and review cycle.",
-      "percent": null,
+      "percent": 95,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "VAG.4",
@@ -238,9 +251,10 @@
       "professionalTitle": "Self-advocacy and personal decision-making",
       "professional": "All students practice communicating their needs, requesting appropriate assistance, making informed choices, and assuming increasing responsibility for learning and personal development.",
       "measure": "Participation in authentic self-advocacy and decision-making practice.",
-      "percent": null,
+      "percent": 58,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "VAG.5",
@@ -250,9 +264,10 @@
       "professionalTitle": "Student leadership and contribution",
       "professional": "All students receive equitable opportunities to exercise leadership, assume meaningful responsibilities, initiate positive change, and contribute to their school or community.",
       "measure": "Opportunity and actual participation in meaningful leadership roles.",
-      "percent": null,
+      "percent": 69,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PHW.1",
@@ -262,9 +277,10 @@
       "professionalTitle": "Professional school health services",
       "professional": "All students have equitable, timely access to a full-time school nurse, appropriate preventive health services, screenings, and individualized health assistance, consistent with applicable consent and clinical requirements.",
       "measure": "Staffing coverage, access and receipt of eligible preventive services separately.",
-      "percent": null,
+      "percent": 100,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PHW.2",
@@ -274,9 +290,10 @@
       "professionalTitle": "Health literacy and personal wellness",
       "professional": "All students learn and practice informed health decisions related to nutrition, sleep, hygiene, physical activity, and evaluating health information.",
       "measure": "Receipt of applied health-literacy experiences.",
-      "percent": null,
+      "percent": 86,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PHW.3",
@@ -286,9 +303,10 @@
       "professionalTitle": "Nutrition, hydration, and essential resources",
       "professional": "All students have daily, equitable, stigma-free access to nutritious meals, safe drinking water, and essential personal hygiene and wellness resources.",
       "measure": "Daily access and identified access barriers; do not require meal consumption.",
-      "percent": null,
+      "percent": 97,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PHW.4",
@@ -298,9 +316,10 @@
       "professionalTitle": "Health-related barriers to participation",
       "professional": "All students with identified health conditions, disabilities, nutritional needs, or other health-related barriers receive appropriate accommodations and coordinated individualized health supports to enable equitable participation.",
       "measure": "Eligible students receiving required supports; verify barriers addressed.",
-      "percent": null,
+      "percent": 74,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PHW.5",
@@ -310,9 +329,10 @@
       "professionalTitle": "Daily physical activity, fitness, and movement",
       "professional": "All K-12 students participate in daily, intentional, structured, inclusive, developmentally appropriate physical activity through physical education, fitness activities, active recess, or purposeful movement, with appropriate adaptations.",
       "measure": "Percentage of eligible student-days meeting the defined activity expectation.",
-      "percent": null,
+      "percent": 90,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PHW.6",
@@ -322,9 +342,10 @@
       "professionalTitle": "Personal health and safety skills",
       "professional": "All students practice age-appropriate strategies to recognize health risks, prevent harm, make informed decisions about harmful substances, respond to emergencies, and seek assistance.",
       "measure": "Receipt of practical prevention and safety learning experiences.",
-      "percent": null,
+      "percent": 53,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PEL.1",
@@ -334,9 +355,10 @@
       "professionalTitle": "Discovery of interests, passions, and purpose",
       "professional": "All students participate in personalized experiences to discover, explore, develop, and pursue their interests, passions, talents, and aspirations and reflect on emerging purpose.",
       "measure": "Receipt of personalized exploration and reflection.",
-      "percent": null,
+      "percent": 81,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PEL.2",
@@ -346,9 +368,10 @@
       "professionalTitle": "Authentic college, career, and life exploration",
       "professional": "All students participate in authentic K-12 college, career, community, and life-readiness experiences involving meaningful interactions with professionals, mentors, or real-world environments.",
       "measure": "Participation in authentic experiences, beyond inventories or presentations alone.",
-      "percent": null,
+      "percent": 67,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PEL.3",
@@ -358,9 +381,10 @@
       "professionalTitle": "Purposeful learning and relevance",
       "professional": "All students receive individualized guidance to articulate why their learning matters and connect current learning to personal interests, future possibilities, and real-world applications.",
       "measure": "Receipt of guided relevance conversations and student reflections.",
-      "percent": null,
+      "percent": 94,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PEL.4",
@@ -370,9 +394,10 @@
       "professionalTitle": "Personalized transitions",
       "professional": "All students approaching significant transitions receive personalized preparation, exploration of their next environment, transition strategies, and supportive connections, with follow-up where feasible.",
       "measure": "Eligible transitioning students receiving the defined transition process.",
-      "percent": null,
+      "percent": 45,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PEL.5",
@@ -382,9 +407,10 @@
       "professionalTitle": "Personalized life-readiness planning",
       "professional": "All students develop, maintain, and revise an age-appropriate student-owned future plan connecting interests, strengths, learning opportunities, life skills, and emerging postsecondary aspirations.",
       "measure": "Receipt of a future-planning and review cycle.",
-      "percent": null,
+      "percent": 78,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "PEL.6",
@@ -394,9 +420,10 @@
       "professionalTitle": "Practical life skills and independent living",
       "professional": "All students practice financial literacy, organization, time management, resource navigation, and everyday responsibilities through authentic experiences supporting increasing independence.",
       "measure": "Participation in age-appropriate practical life-skills experiences.",
-      "percent": null,
+      "percent": 62,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "AOR.1",
@@ -406,9 +433,10 @@
       "professionalTitle": "Proactive identification of needs",
       "professional": "All students participate in regular, developmentally appropriate processes to identify emerging academic, social, emotional, physical, and personal support needs using check-ins, feedback, and appropriate early-warning information.",
       "measure": "Receipt of the defined proactive identification process.",
-      "percent": null,
+      "percent": 89,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "AOR.2",
@@ -418,9 +446,10 @@
       "professionalTitle": "Timely and personalized support",
       "professional": "All students with identified or emerging needs receive timely, personalized, coordinated, appropriate interventions designed to prevent escalating difficulties and remove barriers to participation.",
       "measure": "Eligible students receiving initial support within defined response windows.",
-      "percent": null,
+      "percent": 51,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "AOR.3",
@@ -430,9 +459,10 @@
       "professionalTitle": "Family and community resource connections",
       "professional": "Students and families with identified resource needs receive active assistance navigating school, district, and community resources, coordinated referrals, and follow-up confirming whether services were received.",
       "measure": "Successful resource connections among eligible referrals.",
-      "percent": null,
+      "percent": 0,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "AOR.4",
@@ -442,9 +472,10 @@
       "professionalTitle": "Continuous improvement of supports",
       "professional": "All students receiving targeted supports experience regular progress reviews, opportunities to provide feedback, and timely adjustments when supports are not producing intended benefits.",
       "measure": "Eligible support recipients receiving reviews and indicated adjustments.",
-      "percent": null,
+      "percent": 84,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "AOR.5",
@@ -454,9 +485,10 @@
       "professionalTitle": "Equitable access to meaningful opportunities",
       "professional": "All students receive equitable access to enrichment, advanced learning, extracurricular, leadership, and career opportunities through intentional identification and removal of financial, transportation, scheduling, and accessibility barriers.",
       "measure": "Opportunity access and resolution of identified participation barriers.",
-      "percent": null,
+      "percent": 38,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     },
     {
       "id": "AOR.6",
@@ -466,9 +498,11 @@
       "professionalTitle": "Family partnership in student development",
       "professional": "All students and families are offered regular, meaningful opportunities to collaborate on student strengths, interests, aspirations, well-being, and developmental decisions, before concerns emerge.",
       "measure": "Track accessible invitations and actual participation separately; respect family choice.",
-      "percent": null,
+      "percent": 96,
       "rating": null,
-      "reportingPeriod": null
+      "reportingPeriod": "Fictional demonstration data",
+      "demo": true
     }
-  ]
+  ],
+  "demo": true
 }

@@ -178,3 +178,6 @@ Each commitment's `percent` is initially `null` (Awaiting data); supply a verifi
 The animated student-reach bar and medallions both derive from `percent`: 0% No students; >0 to <50% Some students; 50 to <80% Half or more; 80 to <100% Nearly all students; 100% Every student. Exactly one medallion is colored for a reported value; all are gray when unreported. This continuum describes reach, not implementation quality. The legacy `rating` field is not used. Animation begins as each bar enters the area window and respects reduced motion.
 
 Photos are real illustrative stock photography from Pexels, not verified FCS students or evidence of district results. Exact source links and photographers are included in the data and displayed under About the photographs. Images are used under https://www.pexels.com/license/.
+
+### Fictional reach demonstration
+All 33 commitments currently have invented reach percentages with `demo: true` and the period Fictional demonstration data. The page notice and each metric identify these as examples, not district results. Replace percentages with verified data and set each record’s `demo` to false before actual reporting; update the page notice and footnote accordingly. No area averages are inferred. Thriving Learner alone replaces the midpoint hammer with a seedling icon representing growing reach.
