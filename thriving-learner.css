@@ -33,3 +33,8 @@ footer.site-footer{box-sizing:border-box;width:100%;margin-top:auto;display:grid
 .data-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:14px 0 18px}.data-controls p{margin:0;font-size:14px;color:#616958}.data-controls button{border:1px solid #b4a05e;border-radius:6px;padding:9px 15px;background:#fff;color:#40371b;font-size:14px;font-weight:700;cursor:pointer}.data-controls button:disabled{opacity:.6;cursor:wait}.data-controls [data-source="fallback"],.data-controls [data-source="error"]{color:#8d3f24;font-weight:600}@media(max-width:600px){.data-controls{align-items:flex-start}.data-controls button{flex-shrink:0}}
 
 .data-actions{display:flex;align-items:center;gap:9px}.data-actions #download-pdf{background:#17211c;color:#f4e5ab;border-color:#877334}.pdf-status{font-size:14px;color:#53634e;margin:0 0 15px}.pdf-status:empty{display:none}.pdf-status[data-state="error"]{color:#943f2c;font-weight:600}@media(max-width:600px){.data-controls{flex-wrap:wrap}.data-actions{flex-wrap:wrap}}
+
+/* Full-width, uncropped artwork follows the homepage banner layout. */
+.thriving-hero{width:100%;background:#000}
+.thriving-hero img{display:block;width:100%;height:auto;max-width:3840px;margin:0 auto}
+@media print{.thriving-hero{display:none}}
