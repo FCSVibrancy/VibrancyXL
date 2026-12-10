@@ -93,3 +93,8 @@ body.home-page{background:#000}
 .home-page .pathways>.pathway[data-layout=learning]::before{content:"";position:absolute;inset:27% 3% 7% 15%;z-index:-1;background:url("assets/vibrant-learning-logo.webp") center/contain no-repeat;opacity:.13;filter:url("#learning-logo-relief");pointer-events:none}
 .home-page .pathways>.pathway[data-layout=learning]:is(:hover,:focus-visible,:focus-within){box-shadow:inset 1px 1px 0 #ffffff80,0 0 0 1px #c5ab61,0 9px 22px #00000030}
 @media(max-width:700px){.home-page .pathways>.pathway[data-layout=learning]::before{inset:24% 0 4% 22%;opacity:.10}}
+
+/* Warm amber linework adds definition without a neon glow. */
+.home-page .pathways>.pathway[data-layout]>.icon{color:#f0b941;border-color:#d0a044;text-shadow:0 1px 1px #00000060}
+.home-page .pathways>.pathway[data-layout]>.icon::after{border-color:#f1c76a66}
+.home-page .pathways>.pathway[data-layout]>.icon svg{filter:drop-shadow(0 1px 1px #00000066)}
