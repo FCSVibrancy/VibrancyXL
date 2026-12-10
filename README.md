@@ -181,3 +181,18 @@ Photos are real illustrative stock photography from Pexels, not verified FCS stu
 
 ### Fictional reach demonstration
 All 33 commitments currently have invented reach percentages with `demo: true` and the period Fictional demonstration data. The page notice and each metric identify these as examples, not district results. Replace percentages with verified data and set each record’s `demo` to false before actual reporting; update the page notice and footnote accordingly. No area averages are inferred. Thriving Learner alone replaces the midpoint hammer with a seedling icon representing growing reach.
+
+## Thriving Learner live Google Sheets controls
+
+The `Thriving Learner` tab in the existing FCS Vibrancy 5.0 XL workbook controls this dashboard:
+https://docs.google.com/spreadsheets/d/1NJTD9kym-A6BeEFsEXm8bsCVG5jSE0EAjYuR5lAXpAU/edit#gid=1282963346
+
+The authored block is A1:R51. Row 2 controls the page title and introduction; rows 3–8 control the six area tiles; rows 9–41 control the 33 commitments; rows 42–46 control the five medallion labels/descriptions; rows 47–51 contain editing help. Match by stable type/ID, not row position. Keep all 18 headers and original IDs; use visibility to hide records. Sort order can reorder areas and commitments. The bounded public read is A1:R160.
+
+Primary editing fields: D title, E public description, F percent (0–100; blank = Awaiting data), G fictional-data checkbox, H reporting period. Area photos and alt text are I/J, with credit/link P/Q. Professional title/description/measurement focus are K/L/M. N sets order and O visibility. Use existing `assets/` paths or public HTTPS image URLs. Links must be direct images; Drive sharing pages are not image files. Do not place confidential student or counseling records on the public control tab.
+
+`thriving-controls.js` parses and validates the CSV response, preserving blank vs zero, checkbox false, decimals, stable IDs, safe image URLs, and professional descriptions. Both the bar and selected medallion derive from the same percentage. Scale text is editable; thresholds remain 0%, >0–<50%, 50–<80%, 80–<100%, and 100%. Changing a label does not change a threshold.
+
+Each page open and Refresh data performs a live read. Refresh preserves the currently selected area. Google may briefly cache updates. Failures or invalid controls show an explicit Saved fallback message and use the bundled, labeled fictional snapshot; no silent invented replacement values are used. The page automatically distinguishes all-demo, mixed, and reported values using individual G checkboxes. Previously downloaded PDFs are static and require regeneration.
+
+Validation: `node --test tests/thriving-controls.cjs`. Browser verification checks the native Google-rendered sheet and the dashboard's live-data state, with a temporary fictional reach edit restored after the check.
