@@ -98,3 +98,25 @@ body.home-page{background:#000}
 .home-page .pathways>.pathway[data-layout]>.icon{color:#f0b941;border-color:#d0a044;text-shadow:0 1px 1px #00000060}
 .home-page .pathways>.pathway[data-layout]>.icon::after{border-color:#f1c76a66}
 .home-page .pathways>.pathway[data-layout]>.icon svg{filter:drop-shadow(0 1px 1px #00000066)}
+
+/* Varied proportions retain each component's approved relative position. */
+@media(min-width:1201px){
+ .home-page .pathways{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:minmax(175px,auto) minmax(260px,auto) minmax(200px,auto) minmax(250px,auto) minmax(200px,auto);grid-template-areas:"learning learning learning learning learning learning learning ecosystem ecosystem ecosystem ecosystem ecosystem" "learning learning learning learning learning learning learning thriving thriving thriving thriving thriving" "learning learning learning learning learning learning learning culture culture culture culture culture" "logistics logistics logistics logistics logistics dimensions dimensions dimensions dimensions dimensions dimensions dimensions" "technical technical technical technical journey journey journey journey journey journey journey journey"}
+ .home-page .pathways>.pathway[data-layout=learning]{padding:40px}
+ .home-page .pathways>.pathway[data-layout=thriving]{padding:32px}
+ .home-page .pathways>.pathway[data-layout=dimensions]{padding:32px}
+ .home-page .pathways>.pathway[data-layout=journey]{padding:30px}
+}
+@media(min-width:701px) and (max-width:1200px){
+ .home-page .pathways{grid-template-columns:1.08fr 1fr;grid-template-rows:minmax(180px,auto) minmax(265px,auto) minmax(210px,auto) minmax(260px,auto) minmax(225px,auto)}
+}
+@media(max-width:700px){
+ .home-page .pathways>.pathway[data-layout=learning]{min-height:400px}
+ .home-page .pathways>.pathway[data-layout=ecosystem]{min-height:200px}
+ .home-page .pathways>.pathway[data-layout=thriving]{min-height:260px}
+ .home-page .pathways>.pathway[data-layout=culture]{min-height:220px}
+ .home-page .pathways>.pathway[data-layout=logistics]{min-height:210px}
+ .home-page .pathways>.pathway[data-layout=dimensions]{min-height:285px}
+ .home-page .pathways>.pathway[data-layout=technical]{min-height:205px}
+ .home-page .pathways>.pathway[data-layout=journey]{min-height:245px}
+}
