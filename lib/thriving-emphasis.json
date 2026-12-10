@@ -1,0 +1,215 @@
+{
+  "keys": {
+    "SSC.1": [
+      "full-time school counselor",
+      "talk individually",
+      "interests, goals, personal growth"
+    ],
+    "SSC.2": [
+      "regular, meaningful conversations",
+      "adult at school they know and trust",
+      "strengths, interests, hopes, and needs"
+    ],
+    "SSC.3": [
+      "match their interests",
+      "build friendships",
+      "connection to school"
+    ],
+    "SSC.4": [
+      "bullying, harassment, discrimination",
+      "safely report",
+      "timely assistance"
+    ],
+    "SSC.5": [
+      "welcomed, respected, and included",
+      "positive friendships",
+      "important part"
+    ],
+    "EWR.1": [
+      "regularly participates",
+      "school counseling program",
+      "understand their emotions",
+      "healthy relationships"
+    ],
+    "EWR.2": [
+      "learn and practice",
+      "manage emotions",
+      "handle stress",
+      "overcome setbacks"
+    ],
+    "EWR.3": [
+      "healthy friendships",
+      "communicate respectfully",
+      "personal boundaries",
+      "disagreements"
+    ],
+    "EWR.4": [
+      "mental health",
+      "recognize",
+      "appropriate services and qualified professionals"
+    ],
+    "EWR.5": [
+      "technology and social media responsibly",
+      "digital distractions",
+      "healthy technology habits"
+    ],
+    "VAG.1": [
+      "meaningful opportunities",
+      "share ideas",
+      "help shape decisions",
+      "feedback"
+    ],
+    "VAG.2": [
+      "discover their strengths",
+      "understand their values",
+      "develop confidence"
+    ],
+    "VAG.3": [
+      "personalized guidance",
+      "academic and personal goals",
+      "track their progress",
+      "make adjustments"
+    ],
+    "VAG.4": [
+      "speak up for themselves",
+      "communicate their needs",
+      "informed choices",
+      "responsibility"
+    ],
+    "VAG.5": [
+      "be a leader",
+      "meaningful opportunities",
+      "initiate positive change",
+      "make a difference"
+    ],
+    "PHW.1": [
+      "fair and timely access",
+      "full-time school nurse",
+      "health screenings",
+      "individual health assistance"
+    ],
+    "PHW.2": [
+      "informed, healthy choices",
+      "nutrition, sleep, physical activity, personal hygiene",
+      "daily life and learning"
+    ],
+    "PHW.3": [
+      "daily access",
+      "nutritious meals",
+      "safe drinking water",
+      "without embarrassment"
+    ],
+    "PHW.4": [
+      "health condition, disability, nutritional need",
+      "individual assistance",
+      "appropriate adjustments"
+    ],
+    "PHW.5": [
+      "daily, purposeful, structured physical activity",
+      "grades K-12",
+      "ages and abilities",
+      "meaningful participation"
+    ],
+    "PHW.6": [
+      "health and safety risks",
+      "harmful substances and behaviors",
+      "emergencies",
+      "seek help"
+    ],
+    "PEL.1": [
+      "personalized experiences",
+      "interests, passions, talents, and dreams",
+      "what matters to them"
+    ],
+    "PEL.2": [
+      "beginning in elementary school",
+      "real-world experiences",
+      "professionals, mentors, and community members"
+    ],
+    "PEL.3": [
+      "why their learning matters",
+      "interests and future goals",
+      "everyday life"
+    ],
+    "PEL.4": [
+      "major change",
+      "personalized guidance, preparation, and support",
+      "next steps"
+    ],
+    "PEL.5": [
+      "create, review, and update",
+      "personal plan",
+      "strengths, interests, dreams",
+      "goals for life beyond school"
+    ],
+    "PEL.6": [
+      "real-world experiences",
+      "practical life skills",
+      "managing money",
+      "organizing their time",
+      "increasingly independent"
+    ],
+    "AOR.1": [
+      "regular check-ins",
+      "academically, socially, emotionally, and physically",
+      "before they become significant challenges"
+    ],
+    "AOR.2": [
+      "timely, personalized, and coordinated support",
+      "individual needs",
+      "barriers to learning"
+    ],
+    "AOR.3": [
+      "identified need",
+      "personalized assistance",
+      "school and community resources",
+      "follow-up"
+    ],
+    "AOR.4": [
+      "review their progress",
+      "share feedback",
+      "adjustments to their support"
+    ],
+    "AOR.5": [
+      "guidance and fair opportunities",
+      "financial, transportation, scheduling, accessibility",
+      "barriers to participation"
+    ],
+    "AOR.6": [
+      "regular, meaningful opportunities",
+      "strengths, interests, hopes",
+      "well-being",
+      "help shape decisions"
+    ]
+  },
+  "area_keys": [
+    [
+      "safe, welcomed, valued, and connected"
+    ],
+    [
+      "understand their emotions",
+      "healthy relationships",
+      "life's challenges"
+    ],
+    [
+      "be heard",
+      "strengths",
+      "meaningful choices",
+      "personal growth"
+    ],
+    [
+      "resources, knowledge, experiences, and support",
+      "healthy and active life"
+    ],
+    [
+      "interests",
+      "possibilities",
+      "purpose",
+      "successful and fulfilling life"
+    ],
+    [
+      "opportunities, resources, and personalized support",
+      "regardless of their circumstances"
+    ]
+  ]
+}

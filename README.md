@@ -196,3 +196,17 @@ Primary editing fields: D title, E public description, F percent (0–100; blank
 Each page open and Refresh data performs a live read. Refresh preserves the currently selected area. Google may briefly cache updates. Failures or invalid controls show an explicit Saved fallback message and use the bundled, labeled fictional snapshot; no silent invented replacement values are used. The page automatically distinguishes all-demo, mixed, and reported values using individual G checkboxes. Previously downloaded PDFs are static and require regeneration.
 
 Validation: `node --test tests/thriving-controls.cjs`. Browser verification checks the native Google-rendered sheet and the dashboard's live-data state, with a temporary fictional reach edit restored after the check.
+
+## Current-data Thriving Learner PDF download
+
+Download PDF calls `/api/thriving-report` and performs a fresh read of the same `Thriving Learner!A1:R160` controls used by the dashboard. The server validates the sheet with `thriving-controls.js`, then generates a PDF with all visible area/commitment descriptions, current percentages, progress bars, selected medallions, and bolded key phrases. The seedling and reach bands match the dashboard. DEMO flags and a generation timestamp are carried into the report.
+
+The report uses a compact two-column Letter layout, at most four pages, with embedded SIL Open Font License Lato regular/bold fonts under `assets/fonts/`. The font license is included. It fits the current six areas and 33 commitments in four pages. If later wording cannot fit legibly within four pages, the endpoint returns an explicit error rather than clipping text or adding pages. If live sheet access fails, PDF generation returns an error; it never substitutes stale saved data. Responses use no-store caching and a PDF attachment filename. Vercel includes the font assets in the function bundle.
+
+Validation: `node --test tests/thriving-controls.cjs tests/thriving-report.cjs`; rendered four-page visual review; current-data endpoint download and browser button success state.
+
+## Homepage diagram layout and restored media
+
+The approved eight-slot diagram governs placement only: Learning spans the first three left rows; Ecosystem, Thriving Learner, and Culture and Community stack on the right; Logistics / learner-success dimensions form the next row; Technical Information / the Journey form the last row. Existing content and destinations remain in use. The former standalone Accountability slot is omitted from this diagram's main grid; its page remains available at its existing URL.
+
+The header, footer, medallion and loading resources under `shared/`, plus the existing project header/banner/logo assets, are published with the site instead of referencing missing files. Homepage live-sheet label handling now tolerates absent optional elements and updates the district header correctly. The layout becomes a single column on narrow screens.

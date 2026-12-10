@@ -47,3 +47,25 @@ body.home-page{background:#000}
 .home-page .pathways>[data-thriving]{grid-area:3/4/4/7;display:grid;grid-template-columns:40px 1fr;column-gap:13px;align-content:start;border-color:#6d623c;background:linear-gradient(135deg,#263025,#1a211b)}.home-page [data-thriving] .icon{grid-row:1/4}.home-page [data-thriving] p,.home-page [data-thriving] .explore{grid-column:2;justify-self:start}.home-page .pathways>[data-area=technical-information]{grid-area:5/1/6/3}.home-page .pathways>[data-area=culture-community]{grid-area:5/3/6/5}.home-page .pathways>[data-area=journey]{grid-area:5/5/6/7}
 @media(max-width:1100px){.home-page .pathways>.pathway{grid-area:auto;grid-column:span 2}.home-page .pathways>.pathway-featured{grid-column:1/3;grid-row:1/3}.home-page .pathways>[data-dimension=all]{grid-column:3/5;grid-row:1/2}.home-page .pathways>[data-thriving]{grid-column:3/5;grid-row:2/3;display:flex}}
 @media(max-width:600px){.home-page .pathways>.pathway{grid-column:1/-1;grid-row:auto}.home-page .pathways>.pathway-featured{grid-row:1}.home-page .pathways>[data-dimension=all],.home-page .pathways>[data-thriving]{grid-column:1/-1;grid-row:auto}}
+
+/* Approved layout diagram: eight destinations, with Learning spanning the top three rows. */
+.home-page .pathways{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(190px,auto)) repeat(2,minmax(210px,auto));grid-template-areas:"learning ecosystem" "learning thriving" "learning culture" "logistics dimensions" "technical journey";gap:20px;aspect-ratio:auto;align-items:stretch;max-width:1400px}
+.home-page .pathways>.pathway{display:flex;flex-direction:column;align-items:flex-start;grid-column:auto;grid-row:auto;min-height:0;padding:26px;overflow:visible}
+.home-page .pathways>[hidden]{display:none!important}
+.home-page .pathways>.pathway[data-layout=learning]{grid-area:learning;padding:36px}
+.home-page .pathways>.pathway[data-layout=ecosystem]{grid-area:ecosystem}
+.home-page .pathways>.pathway[data-layout=thriving]{grid-area:thriving}
+.home-page .pathways>.pathway[data-layout=culture]{grid-area:culture}
+.home-page .pathways>.pathway[data-layout=logistics]{grid-area:logistics}
+.home-page .pathways>.pathway[data-layout=dimensions]{grid-area:dimensions;padding:26px}
+.home-page .pathways>.pathway[data-layout=technical]{grid-area:technical}
+.home-page .pathways>.pathway[data-layout=journey]{grid-area:journey}
+.home-page .pathways>.pathway:not(.pathway-featured){display:grid;grid-template-columns:46px minmax(0,1fr);gap:0 16px;align-content:start}
+.home-page .pathways>.pathway:not(.pathway-featured)>.icon{grid-column:1;grid-row:1/5;width:42px;height:42px;margin:0}
+.home-page .pathways>.pathway:not(.pathway-featured)>:not(.icon){grid-column:2;min-width:0}
+.home-page .pathways>.pathway:not(.pathway-featured) h3{font-size:22px;line-height:1.3;margin:0 0 10px}
+.home-page .pathways>.pathway:not(.pathway-featured) p{font-size:16px;line-height:1.6;margin:0 0 16px}
+.home-page .pathways>.pathway:not(.pathway-featured) .explore{font-size:14px;min-height:32px;justify-self:start}
+.home-page .pathway-featured h3{font-size:clamp(32px,3.4vw,48px)}
+.home-page .pathway-featured p{font-size:18px}
+@media(max-width:700px){.home-page .pathways{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"learning" "ecosystem" "thriving" "culture" "logistics" "dimensions" "technical" "journey";gap:16px}.home-page .pathways>.pathway[data-layout=learning]{min-height:340px;padding:28px}.home-page .pathways>.pathway:not(.pathway-featured){padding:24px;grid-template-columns:40px minmax(0,1fr);column-gap:13px}.home-page .pathways>.pathway:not(.pathway-featured) h3{font-size:21px}.home-page .pathways>.pathway:not(.pathway-featured) .icon{width:36px;height:36px}.home-page .pathways>.pathway[data-layout=dimensions]{min-height:0}}

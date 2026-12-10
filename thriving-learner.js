@@ -48,3 +48,9 @@ async function refreshControls(){
 }
 $('refresh-data').addEventListener('click',refreshControls);
 refreshControls();
+
+async function downloadReport(){
+ const button=$('download-pdf'),status=$('pdf-status');button.disabled=true;button.setAttribute('aria-busy','true');status.textContent='Generating PDF from current Google Sheet data…';status.dataset.state='loading';
+ try{const response=await fetch('/api/thriving-report?_='+Date.now(),{cache:'no-store'});if(!response.ok){let message='Unable to generate the current-data PDF. Please try again.';try{message=(await response.json()).error||message}catch{}throw Error(message)}if(!response.headers.get('content-type')?.includes('application/pdf'))throw Error('The server did not return a PDF. Please try again.');const blob=await response.blob();const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download='Thriving_Learner_Dashboard.pdf';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);status.textContent='PDF downloaded using current Google Sheet data.';status.dataset.state='success'}catch(error){status.textContent=error.message;status.dataset.state='error'}finally{button.disabled=false;button.removeAttribute('aria-busy')}
+}
+$('download-pdf').addEventListener('click',downloadReport);
