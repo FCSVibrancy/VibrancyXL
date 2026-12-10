@@ -87,3 +87,9 @@ body.home-page{background:#000}
 .home-page .pathways>.pathway[data-layout] .icon{color:var(--tile-accent);border-color:var(--tile-accent)}
 .home-page .pathways>.pathway[data-layout]:is(:hover,:focus-visible,:focus-within){background:var(--tile-bg);border-color:#c5ab61;transform:translateY(-3px);box-shadow:0 0 0 1px #c5ab61,0 8px 20px #00000026;outline:none}
 @media(prefers-reduced-motion:reduce){.home-page .pathways>.pathway[data-layout]{transition:none}.home-page .pathways>.pathway[data-layout]:is(:hover,:focus-visible,:focus-within){transform:none}}
+
+/* Original learning logo, softly blended into the gold tile as a raised watermark. */
+.home-page .pathways>.pathway[data-layout=learning]{position:relative;isolation:isolate;box-shadow:inset 1px 1px 0 #ffffff80,inset -1px -1px 0 #8c79452b,0 5px 15px #00000020}
+.home-page .pathways>.pathway[data-layout=learning]::before{content:"";position:absolute;inset:27% 3% 7% 15%;z-index:-1;background:url("assets/vibrant-learning-logo.webp") center/contain no-repeat;opacity:.13;filter:url("#learning-logo-relief");pointer-events:none}
+.home-page .pathways>.pathway[data-layout=learning]:is(:hover,:focus-visible,:focus-within){box-shadow:inset 1px 1px 0 #ffffff80,0 0 0 1px #c5ab61,0 9px 22px #00000030}
+@media(max-width:700px){.home-page .pathways>.pathway[data-layout=learning]::before{inset:24% 0 4% 22%;opacity:.10}}
