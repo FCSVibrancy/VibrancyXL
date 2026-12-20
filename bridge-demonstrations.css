@@ -4,3 +4,20 @@
 
 /* User-provided full-width header: preserve the full composition and aspect ratio. */
 .bridge-header-banner{display:block;width:100%;background:#070807;line-height:0}.bridge-header-banner img{display:block;width:100%;height:auto;max-width:2400px;margin:0 auto}.bridge-page-links{display:flex;justify-content:flex-end;gap:18px;flex-wrap:wrap;padding:18px 0 0;font-size:12px;font-weight:700;color:#68613e}.bridge-page-links a{text-decoration:none;border-bottom:1px solid #b5a56e;padding-bottom:3px}.bridge-hero{grid-template-columns:1fr}.bridge-hero .hero-copy{padding:32px 40px;max-width:100%}.bridge-hero .hero-copy>p:not(.hero-lead){max-width:760px}.bridge-hero h1{max-width:900px}.bridge-hero .hero-lead{font-size:25px;line-height:1.35}@media(min-width:901px){.bridge-hero .hero-lead br{display:none}.bridge-hero .hero-lead br:after{content:" "}.bridge-hero .hero-lead{max-width:none}.bridge-hero .hero-lead em{margin-left:7px}}@media(max-width:650px){.bridge-page-links{justify-content:flex-start;gap:18px;padding-top:16px;font-size:11px}.bridge-hero .hero-copy{padding:26px}.bridge-hero .hero-lead{font-size:23px}}@media print{.bridge-header-banner,.bridge-page-links{display:none!important}}
+
+/* Compact technical guidance and student requirements access. */
+.technical-grid,.access-grid{align-items:start;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.technical-tile,.access-card{background:#f7f6f1;color:#20221e;border:1px solid #c7bea3;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #0002}
+.technical-tile summary,.access-card summary{list-style:none;cursor:pointer}
+.technical-tile summary::-webkit-details-marker,.access-card summary::-webkit-details-marker{display:none}
+.technical-tile summary{display:flex;align-items:center;gap:10px;padding:20px 16px;min-height:105px}
+.technical-tile summary small{display:block;font-size:10px;color:#79682e;text-transform:uppercase;letter-spacing:1.3px;font-weight:700}
+.technical-tile summary strong{display:block;font-size:15px;line-height:1.3;margin-top:5px}
+.tile-expand{margin-left:auto;color:#806a29;font-size:22px}.technical-tile[open] .tile-expand{transform:rotate(45deg)}
+.technical-body{padding:0 20px 20px;border-top:1px solid #ded8c8}.technical-body h3{font-size:16px;margin:16px 0 8px}.technical-body p{font-size:13px;color:#50544b;margin:0}
+.technical-tile summary:focus-visible,.access-card summary:focus-visible{outline:3px solid #b1974b;outline-offset:-4px}
+.access-notice{display:flex;gap:15px;align-items:center;flex-wrap:wrap;border-left:3px solid #c5b16c;padding:12px 16px;background:#1d201b;color:#e6e3d7;margin-bottom:18px;font-size:12px;border-radius:0 7px 7px 0}.access-notice strong{color:#dfcb89}.access-notice span{color:#c3c5bc}
+.access-card summary{padding:23px;min-height:190px;display:flex;flex-direction:column;gap:12px}.band-label{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#806a29}.access-card summary strong{font-size:20px;line-height:1.3;letter-spacing:-.4px}.access-action{font-size:12px;color:#70602e;margin-top:auto;font-weight:700}.access-card[open]{border-color:#b1984e}.access-body{border-top:1px solid #dcd5c4;padding:20px 23px}.guide-label{font-size:10px;font-weight:700;color:#806a29;display:block;margin-bottom:14px}.access-body p{font-size:13px;color:#50544b}.access-body h3{font-size:13px;margin-bottom:7px}.access-links{display:grid;gap:10px}.access-links a{font-size:12px;font-weight:700;color:#705b23;text-underline-offset:3px}.access-help{font-size:12px;color:#c2c4bb;margin:18px 0 0}
+@media(max-width:1000px){.technical-grid,.access-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.technical-grid,.access-grid{grid-template-columns:1fr}.technical-tile summary{min-height:85px}.access-card summary{min-height:160px}}
+@media print{.technical-grid,.access-grid{grid-template-columns:repeat(2,1fr)}.technical-tile,.access-card{break-inside:avoid}.access-notice,.access-help{color:#222;background:white}}
