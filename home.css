@@ -120,3 +120,10 @@ body.home-page{background:#000}
  .home-page .pathways>.pathway[data-layout=technical]{min-height:205px}
  .home-page .pathways>.pathway[data-layout=journey]{min-height:245px}
 }
+
+/* BRIDGE sits beneath the more compact Vibrant Learning tile. */
+.home-page .pathways{grid-template-rows:minmax(175px,auto) minmax(260px,auto) minmax(220px,auto) minmax(250px,auto) minmax(200px,auto);grid-template-areas:"learning ecosystem" "learning thriving" "bridge culture" "logistics dimensions" "technical journey"}
+.home-page .pathways>.pathway[data-layout=bridge]{grid-area:bridge;--tile-bg:#e7e1d0;--tile-edge:#b7a77b}
+@media(min-width:1201px){.home-page .pathways{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-areas:"learning learning learning learning learning learning learning ecosystem ecosystem ecosystem ecosystem ecosystem" "learning learning learning learning learning learning learning thriving thriving thriving thriving thriving" "bridge bridge bridge bridge bridge bridge bridge culture culture culture culture culture" "logistics logistics logistics logistics logistics dimensions dimensions dimensions dimensions dimensions dimensions dimensions" "technical technical technical technical journey journey journey journey journey journey journey journey"}}
+@media(min-width:701px) and (max-width:1200px){.home-page .pathways{grid-template-columns:1.08fr 1fr}}
+@media(max-width:700px){.home-page .pathways{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"learning" "bridge" "ecosystem" "thriving" "culture" "logistics" "dimensions" "technical" "journey"}.home-page .pathways>.pathway[data-layout=learning]{min-height:320px}.home-page .pathways>.pathway[data-layout=bridge]{min-height:225px}}
