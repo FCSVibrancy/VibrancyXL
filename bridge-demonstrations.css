@@ -32,3 +32,24 @@ a.grade-requirement-button:hover{background:#f1e5b6;border-color:#f0d579;box-sha
 .grade-requirement-guide:target{display:block}.grade-requirement-guide h3{font-size:23px;margin:8px 0 14px}.grade-requirement-guide p{font-size:14px;color:#50544b}
 @media(max-width:900px){.grade-requirement-buttons{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:550px){.grade-requirement-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}.grade-requirement-guide{padding:20px}}
+
+/* Grade 9: seven BRIDGE demonstration components. */
+.bridge-components{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;align-items:start}
+.bridge-component{grid-column:span 3;border:1px solid #b9ac7e;border-radius:13px;background:linear-gradient(145deg,#f7f5ec,#eae6d8);color:#20231e;box-shadow:inset 1px 1px #fff9,0 4px 15px #0003;overflow:hidden}
+.bridge-component:nth-child(n+5){grid-column:span 4}
+.bridge-component summary{list-style:none;cursor:pointer;padding:25px 22px;min-height:310px;display:flex;flex-direction:column;align-items:flex-start}
+.bridge-component summary::-webkit-details-marker{display:none}
+.component-medallion{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;border:2px solid #bca15d;background:radial-gradient(circle at 30% 20%,#414337,#171b16 75%);color:#e2c978;box-shadow:inset 0 0 0 3px #24271f,inset 0 0 0 4px #bca15d66,0 3px 5px #0003;margin-bottom:19px}.component-medallion svg{width:29px;height:29px;filter:drop-shadow(0 1px 1px #000)}
+.component-number{font-size:9px;letter-spacing:1.6px;font-weight:700;color:#78652d;margin-bottom:8px}
+.bridge-component summary h3{font-size:21px;line-height:1.25;letter-spacing:-.4px;margin:0 0 12px;color:#20231e}
+.bridge-component summary p{font-size:13px;line-height:1.55;color:#55594e;margin:0 0 20px}
+.component-open{font-size:11px;font-weight:700;color:#776128;margin-top:auto;display:flex;justify-content:space-between;gap:15px;width:100%}.component-open>span{font-size:18px;line-height:1}
+.bridge-component[open]{border-color:#d8be70}.bridge-component[open] .component-open>span{transform:rotate(45deg)}
+.bridge-component summary:focus-visible{outline:3px solid #b59a49;outline-offset:-5px}
+.component-content{padding:0 22px 6px;border-top:1px solid #cfc7ae;background:#fffdf6}
+.component-content>div{padding:18px 0;border-bottom:1px solid #e1dccb}.component-content>div:last-child{border:0}
+.component-content h4{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#79642a;margin:0 0 8px}
+.component-content p{font-size:13px;line-height:1.65;color:#50544a;margin:0}
+@media(max-width:1100px){.bridge-component,.bridge-component:nth-child(n+5){grid-column:span 6}.bridge-component:last-child{grid-column:span 12}.bridge-component summary{min-height:285px}}
+@media(max-width:550px){.bridge-component,.bridge-component:nth-child(n+5){grid-column:span 12}.bridge-component summary{min-height:0;padding:23px}.component-content{padding-left:23px;padding-right:23px}}
+@media print{.bridge-component{break-inside:avoid}.component-content{display:block!important}}
