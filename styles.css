@@ -163,3 +163,9 @@ dialog.purpose-dialog{max-height:96dvh}
  dialog.evidence-dialog{width:calc(100vw - 16px);max-height:96dvh;height:96dvh}
 }
 @media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+
+/* Center the district identity within indicator and experience windows. */
+.purpose-brand>span{display:flex;align-items:center;min-height:44px;border-left:2px solid #c5b16c}
+.purpose-brand small{margin-top:0}
+.purpose-brand .header-mark{display:block;width:76px;height:52px;flex:0 0 auto}
+@media(max-width:600px){.purpose-brand>span{min-height:38px}.purpose-brand .header-mark{width:57px;height:46px}}
