@@ -16,3 +16,24 @@ header.site-header .site-header-name .site-header-district,header.site-header .s
 @media(max-width:760px){header.site-header .site-header-identity{gap:12px}header.site-header .site-header-name{min-height:44px;padding-left:12px}header.site-header .site-header-name .site-header-district,header.site-header .site-header-name small{font-size:10px;letter-spacing:1.4px}}
 @media(max-width:380px){header.site-header .site-header-name{min-height:35px}header.site-header .site-header-name .site-header-district,header.site-header .site-header-name small{font-size:9px;letter-spacing:1px}}
 @media print{header.site-header{display:none!important}}
+
+/* Black page canvas lets the Vibrancy banners meet a continuous black edge. */
+body:has(>header.site-header){background:#000;color:#eeeFE9}
+body:has(>header.site-header)>main{background:transparent}
+body:has(>header.site-header)>main>:is(h1,h2,h3,p),body:has(>header.site-header)>main>.intro,body:has(>header.site-header)>main>.intro h1,body:has(>header.site-header)>main .section-heading h2,body:has(>header.site-header)>main .welcome h1,body:has(>header.site-header)>main .vl-hero h1,body:has(>header.site-header)>main .vl-central,body:has(>header.site-header)>main .success-intro h2{color:#f3f2e9}
+body:has(>header.site-header)>main :is(.back,.text-link,.vl-actions a,.vl-hero h2,.eyebrow,.page-eyebrow){color:#d6c484}
+body:has(>header.site-header)>main :is(.intro,.subtitle,.description,.browse-hint,.overview-note,.no-score,.vl-area-note,.vl-area-heading span,.data-controls,.pdf-status){color:#b9bcb2}
+body:has(>header.site-header)>main>.section>.section-heading p,body:has(>header.site-header)>main>.section-heading p,body:has(>header.site-header)>main>.breadcrumb,body:has(>header.site-header)>main>.bridge-page-links,body:has(>header.site-header)>main>.note{color:#b5b8ac}
+body:has(>header.site-header)>main :is(.vl-pills span,.vl-measurements,.vl-accountability,.card,.lens-card,.requirements-grid article,.folder-panel,.example-panel,.review-section,.purpose-strip,.requirements-status,.evidence-note,.preparation-section,.district-details,.dimension-detail,.coverage-details,.coverage-card,.measurement-framework,.expectation,.kpi,.notice,.goal-model,.technical-comparison,.summary,.capacity-report,.dimension-grid article,.chief-metric,.guide-grid article,.legend article,.evidence-levels article){color:#20251c}
+body:has(>header.site-header) details{background:#fff;color:#20251c}
+body:has(>header.site-header)>main :is(.vl-measurements,.chief-metric,.evidence-note,.purpose-strip,.preparation-section,.requirements-status,.review-section) .eyebrow{color:#897336}
+body:has(>header.site-header)>main .guide-links a,body:has(>header.site-header)>main .district-details a{color:#75612a}
+body:has(>header.site-header)>main .overview-note b{color:#ddc77f}
+body:has(>header.site-header) .area-window{color:#20251c}
+@media print{
+body:has(>header.site-header){background:#fff!important;color:#111!important}
+body:has(>header.site-header)>main :is(h1,h2,h3,p,.intro,.subtitle,.description,.eyebrow,.page-eyebrow,.back,.text-link,.vl-actions a,.vl-central,.browse-hint,.overview-note,.no-score,.vl-area-note,.vl-area-heading span,.data-controls,.pdf-status,.note){color:#111!important}
+}
+
+header.site-header{background:#000}
+body:has(>header.site-header)>main :is(.data-controls p,#data-status,#load-status,.pdf-status){color:#b9bcb2}
