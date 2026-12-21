@@ -46,6 +46,11 @@
 .component-sidebar,.workspace-frame{min-width:0;min-height:0;height:100%;max-height:100%}
 .workspace-panel{width:100%;min-width:0;box-sizing:border-box}
 @media print{.component-sidebar,.workspace-frame{height:auto;max-height:none}}
+</style><style>
+/* Panels occupy one fixed window; only their contents scroll. */
+.project-workspace-page .workspace-frame{position:relative;overflow:hidden;contain:size layout;scrollbar-gutter:auto}
+.project-workspace-page .workspace-panel{position:absolute;inset:0;width:100%;height:100%;min-height:0;max-height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;box-sizing:border-box}
+@media print{.project-workspace-page .workspace-frame{contain:none;overflow:visible}.project-workspace-page .workspace-panel{position:static;height:auto;max-height:none;overflow:visible}}
 </style></head><body class="project-workspace-page"><a class="skip" href="#main">Skip to content</a><header class="site-header">
   <a class="site-header-identity" href="/home.html" aria-label="Fleming County Schools home"><svg class="header-mark" viewBox="57 244 854 711" role="img" aria-label="Fleming County Schools Measures of Quality"><image href="/assets/fcs-measures-of-quality-header.jpg" width="960" height="1200"/></svg><span class="site-header-name"><span class="site-header-district">FLEMING COUNTY SCHOOLS</span></span></a>
   <a class="site-header-home" href="/home.html">Vibrancy Home</a>
@@ -58,5 +63,5 @@
   <p class="site-footer-network">A Member of the Learner Success Network</p>
   <p class="site-footer-vision">One Vision. One System. Every Learner Thriving!</p>
 </footer><script>
-(()=>{const root=document.querySelector('.project-workspace');if(!root)return;const tabs=[...root.querySelectorAll('[role="tab"]')],panels=[...root.querySelectorAll('[role="tabpanel"]')],frame=root.querySelector('.workspace-frame');function select(index,focus=false){tabs.forEach((tab,i)=>{const active=i===index;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;panels[i].hidden=!active});frame.scrollTop=0;if(focus)tabs[index].focus({preventScroll:true})}tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>select(index));tab.addEventListener('keydown',event=>{let next=index;if(event.key==='ArrowDown')next=(index+1)%tabs.length;else if(event.key==='ArrowUp')next=(index-1+tabs.length)%tabs.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=tabs.length-1;else return;event.preventDefault();select(next,true)})})})();
+(()=>{const root=document.querySelector('.project-workspace');if(!root)return;const tabs=[...root.querySelectorAll('[role="tab"]')],panels=[...root.querySelectorAll('[role="tabpanel"]')],frame=root.querySelector('.workspace-frame');root.style.height=Math.round(root.getBoundingClientRect().height)+'px';function select(index,focus=false){tabs.forEach((tab,i)=>{const active=i===index;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;panels[i].hidden=!active});panels[index].scrollTop=0;if(focus)tabs[index].focus({preventScroll:true})}tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>select(index));tab.addEventListener('keydown',event=>{let next=index;if(event.key==='ArrowDown')next=(index+1)%tabs.length;else if(event.key==='ArrowUp')next=(index-1+tabs.length)%tabs.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=tabs.length-1;else return;event.preventDefault();select(next,true)})})})();
 </script></body></html>
